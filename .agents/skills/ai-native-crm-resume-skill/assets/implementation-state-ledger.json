@@ -1,0 +1,737 @@
+{
+  "schema_version": 1,
+  "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331",
+  "as_of": "2026-10-04",
+  "states": [
+    {
+      "id": "crm-ui",
+      "capability": "联系人 / Inbox / Kanban",
+      "evidence_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E05",
+        "E06"
+      ],
+      "implementation": "implemented",
+      "wiring": "wired_with_known_gaps",
+      "tested": "历史关键浏览器子集有报告；本包未重跑，不能覆盖所有字段、标签或并发路径",
+      "demo": "页面可展示，不证明现网客户数据",
+      "integration": "未验证",
+      "business_acceptance": "不代表完整 CRM 业务验收",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "边界内的缺项需要后续独立验证，不计作本次已实现成果"
+    },
+    {
+      "id": "followup",
+      "capability": "流程图 / 版本化跟进",
+      "evidence_ids": [
+        "E07",
+        "E08",
+        "E17",
+        "E18",
+        "E54"
+      ],
+      "implementation": "implemented",
+      "wiring": "wired_with_known_gaps",
+      "tested": "代码与部分测试存在；本包未重跑",
+      "demo": "不将编辑器展示等同于所有节点执行成功",
+      "integration": "未验证真实客户自动跟进",
+      "business_acceptance": "保留 UI / 导航 / 通道边界",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "边界内的缺项需要后续独立验证，不计作本次已实现成果"
+    },
+    {
+      "id": "whatsapp-assisted",
+      "capability": "WhatsApp 辅助回复消费",
+      "evidence_ids": [
+        "E14",
+        "E15",
+        "E16",
+        "E50"
+      ],
+      "implementation": "implemented",
+      "wiring": "assisted_path_only",
+      "tested": "历史受控 provider + 本地 receiver；本包未重跑",
+      "demo": "受控验证与静态录制都不能算真实渠道收发",
+      "integration": "本包未验证真实 WhatsApp",
+      "business_acceptance": "独立于普通 Workbench 提案生成",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "边界内的缺项需要后续独立验证，不计作本次已实现成果"
+    },
+    {
+      "id": "workbench-send",
+      "capability": "普通 Workbench 发送提案",
+      "evidence_ids": [
+        "E22",
+        "E23",
+        "E16"
+      ],
+      "implementation": "producer_disconnected",
+      "wiring": "not_closed",
+      "tested": "消费者代码/相关测试存在不证明生产者连通",
+      "demo": "文字草稿不能作为发送成功演示",
+      "integration": "未完成",
+      "business_acceptance": "不可写审批发送全闭环",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "边界内的缺项需要后续独立验证，不计作本次已实现成果"
+    },
+    {
+      "id": "feishu",
+      "capability": "飞书内部事实协作",
+      "evidence_ids": [
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E50"
+      ],
+      "implementation": "interface_implemented",
+      "wiring": "code_wired_live_unverified",
+      "tested": "接口定向测试在仓库；本包未重跑",
+      "demo": "无真实企业端到端验收",
+      "integration": "not_accepted",
+      "business_acceptance": "属于内部事实协作；不是客户通道/卡片批准",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "边界内的缺项需要后续独立验证，不计作本次已实现成果"
+    },
+    {
+      "id": "agent-runtime",
+      "capability": "Pi / 持久 Run / 恢复",
+      "evidence_ids": [
+        "E19",
+        "E20",
+        "E22",
+        "E23",
+        "E26"
+      ],
+      "implementation": "implemented",
+      "wiring": "limited",
+      "tested": "历史合成环境真实模型记录；本包未重跑",
+      "demo": "静态录制不调用模型",
+      "integration": "历史本机范围；当前状态未查",
+      "business_acceptance": "普通 Workbench 按 job 而非客户 lane；部分租约检查与 Run 写入非原子；预算/发送/连续会话边界仍在",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "边界内的缺项需要后续独立验证，不计作本次已实现成果"
+    },
+    {
+      "id": "specialists",
+      "capability": "只读 specialist 协作",
+      "evidence_ids": [
+        "E24",
+        "E25",
+        "E50"
+      ],
+      "implementation": "implemented",
+      "wiring": "read_only_limited",
+      "tested": "历史真实模型报告：partial，总评79 needs_review，Judge80",
+      "demo": "脱敏录制是历史回放",
+      "integration": "历史本机合成任务",
+      "business_acceptance": "not_accepted",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "边界内的缺项需要后续独立验证，不计作本次已实现成果"
+    },
+    {
+      "id": "memory",
+      "capability": "确认客户记忆 / Mem0",
+      "evidence_ids": [
+        "E29",
+        "E30",
+        "E50"
+      ],
+      "implementation": "implemented",
+      "wiring": "sql_authority_optional_ranking",
+      "tested": "历史 completed；总评89 needs_review，Judge92；本包未重跑",
+      "demo": "历史记忆查询合成资料",
+      "integration": "历史本机联调，不证明现在连通",
+      "business_acceptance": "不含自动 LLM 记忆抽取验收",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "边界内的缺项需要后续独立验证，不计作本次已实现成果"
+    },
+    {
+      "id": "knowledge",
+      "capability": "RAG / WeKnora Wiki",
+      "evidence_ids": [
+        "E31",
+        "E32",
+        "E33",
+        "E50"
+      ],
+      "implementation": "implemented",
+      "wiring": "retrieve_only_limited",
+      "tested": "历史本机检索与来源回读；本包未重跑",
+      "demo": "静态来源演示不是内容正确性证明",
+      "integration": "历史本机联调",
+      "business_acceptance": "生成硬预算 / 完整发布人审尚未验收",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "边界内的缺项需要后续独立验证，不计作本次已实现成果"
+    },
+    {
+      "id": "eval-trace",
+      "capability": "Eval / SQL Trace / Langfuse",
+      "evidence_ids": [
+        "E34",
+        "E35",
+        "E36",
+        "E50",
+        "E52"
+      ],
+      "implementation": "implemented",
+      "wiring": "optional_projection",
+      "tested": "历史目标服务真实回读；本包未重跑",
+      "demo": "展示分数不是新运行",
+      "integration": "历史本机联调",
+      "business_acceptance": "Judge、确定性结果、Run终态、业务验收分开",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "边界内的缺项需要后续独立验证，不计作本次已实现成果"
+    },
+    {
+      "id": "dl01",
+      "capability": "CRM MCP 数据与工具契约",
+      "evidence_ids": [
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E56"
+      ],
+      "implementation": "implemented",
+      "wiring": "静态配置/调用路径存在，边界见限制",
+      "tested": "仅本次静态核查；未执行 CRM/CI/镜像测试",
+      "demo": "未运行新演示",
+      "integration": "未运行真实环境联调",
+      "business_acceptance": "未证明生产或客户业务验收",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "仅核实 MCP 与共享 handler；未核实 Agent 数据 CLI；不证明每个 handler 所有资源均已完整验收"
+    },
+    {
+      "id": "ev01",
+      "capability": "失败样本与独立事实期望回归",
+      "evidence_ids": [
+        "E35",
+        "E36",
+        "E52"
+      ],
+      "implementation": "implemented",
+      "wiring": "静态配置/调用路径存在，边界见限制",
+      "tested": "仅本次静态核查；未执行 CRM/CI/镜像测试",
+      "demo": "未运行新演示",
+      "integration": "未运行真实环境联调",
+      "business_acceptance": "未证明生产或客户业务验收",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "测试源码已存在，本次未运行 CRM 单测；未证明自动优化或评测数据已全量接入 CI"
+    },
+    {
+      "id": "op01",
+      "capability": "Docker 产物与服务运行边界",
+      "evidence_ids": [
+        "E62",
+        "E63",
+        "E64"
+      ],
+      "implementation": "implemented",
+      "wiring": "静态配置/调用路径存在，边界见限制",
+      "tested": "仅本次静态核查；未执行 CRM/CI/镜像测试",
+      "demo": "未运行新演示",
+      "integration": "未运行真实环境联调",
+      "business_acceptance": "未证明生产或客户业务验收",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "Worker 镜像不是多阶段且未设非 root USER；应用 TCP 探针不是业务健康；未构建或上线验收"
+    },
+    {
+      "id": "op02",
+      "capability": "版本更新与部署检查流程",
+      "evidence_ids": [
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71"
+      ],
+      "implementation": "implemented",
+      "wiring": "静态配置/调用路径存在，边界见限制",
+      "tested": "仅本次静态核查；未执行 CRM/CI/镜像测试",
+      "demo": "未运行新演示",
+      "integration": "未运行真实环境联调",
+      "business_acceptance": "未证明生产或客户业务验收",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "交互继续或 --skip-backup 可跳过默认保护；不是原子部署、零停机或自动回滚；本次未执行上线/备份恢复"
+    },
+    {
+      "id": "op03",
+      "capability": "CI 检查与受控镜像发布",
+      "evidence_ids": [
+        "E65",
+        "E66"
+      ],
+      "implementation": "implemented",
+      "wiring": "静态配置/调用路径存在，边界见限制",
+      "tested": "仅本次静态核查；未执行 CRM/CI/镜像测试",
+      "demo": "未运行新演示",
+      "integration": "未运行真实环境联调",
+      "business_acceptance": "未证明生产或客户业务验收",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "流水线定义为静态证据；本次未运行；不是每次提交自动生产部署；镜像启动不等于真实业务健康"
+    },
+    {
+      "id": "candidate-DL02",
+      "capability": "组织级 Embedding 凭据与索引查询契约",
+      "evidence_ids": [
+        "E72",
+        "E73",
+        "E74",
+        "E31"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "本轮未调用真实 Embedding 或运行索引；维度是契约值而非效果指标；embedText 有显式 model 覆盖入口，维度校验不能无条件证明语义模型相同；重试不等于索引完成"
+    },
+    {
+      "id": "candidate-GW01",
+      "capability": "Model Gateway 与组织 BYOK 路由一致性",
+      "evidence_ids": [
+        "E20",
+        "E21",
+        "E75"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "本轮静态核查，未重新验证全部 provider；配置与支持名单不证明每个模型真实兼容；月度预检和 after-turn 预算不等于并发调用无超支或 provider 硬上限；不得将安全设计升级为绝无密钥泄漏"
+    },
+    {
+      "id": "candidate-AG08",
+      "capability": "外置 Mem0 排序与 SQL 确认事实的可降级读取",
+      "evidence_ids": [
+        "E30",
+        "E29",
+        "E50"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "不宣称自动 LLM 记忆提取已验收；客户偏好不能升级成公司折扣或报价政策\n读取上限50、返回上限10是配置边界，不是完整读取所有事实；不自动抽取全部聊天；Mem0 user_id 不是 ACL；infer:false 仍可能发生 embedding 成本。\n读取上限50、返回上限10是配置边界，不是完整读取所有事实；不自动抽取全部聊天；Mem0 user_id 不是 ACL；infer:false 仍可能发生 embedding 成本。"
+    },
+    {
+      "id": "candidate-AG09",
+      "capability": "本地 RAG 与外部 Wiki 的不同证据版本",
+      "evidence_ids": [
+        "E31",
+        "E32",
+        "E76",
+        "E33"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "有引用不等于所有自然语言结论已被证据证明；不捏造检索准确率或转化率\n两种版本不是同一实体；raw score 不跨引擎比较；manifest 不是每份原文全文快照，也不保证每句自然语言被证明。\n两种版本不是同一实体；raw score 不跨引擎比较；manifest 不是每份原文全文快照，也不保证每句自然语言被证明。"
+    },
+    {
+      "id": "candidate-AG10",
+      "capability": "外置 WeKnora Wiki 的双重授权与当前来源复核",
+      "evidence_ids": [
+        "E33",
+        "E55",
+        "E50",
+        "E76"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "未证明自动生成/发布全闭环；Wiki 硬生成预算及完整发布审批尚未验收\n不是重建 WeKnora/自动上传/自动生成发布系统；外部 KB 必须统一组织可见，事后过滤 citation 无法消除泄露；派生知识不构成报价/交期批准；生成页数/硬预算未验收。\n不是重建 WeKnora/自动上传/自动生成发布系统；外部 KB 必须统一组织可见，事后过滤 citation 无法消除泄露；派生知识不构成报价/交期批准；生成页数/硬预算未验收。"
+    },
+    {
+      "id": "candidate-AG11",
+      "capability": "真实 Pi 边界观测与外置 Langfuse 脱敏投影",
+      "evidence_ids": [
+        "E34",
+        "E35",
+        "E55",
+        "E19",
+        "E20"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "drain 完成不等于 Langfuse 落库成功；历史回读是本机合成场景，不证明当前连通或生产运行\n不是使用 Langfuse 的自动评测/训练系统；HTTP delivered 不证明最终 ClickHouse 落库；不导出 prompt/outputs/args/results/exception/PII；未实现 Langfuse 全量删除协调与备份擦除。\n不是使用 Langfuse 的自动评测/训练系统；HTTP delivered 不证明最终 ClickHouse 落库；不导出 prompt/outputs/args/results/exception/PII；未实现 Langfuse 全量删除协调与备份擦除。"
+    },
+    {
+      "id": "candidate-AG12",
+      "capability": "来源断言核验与按版本复用的语义 Judge",
+      "evidence_ids": [
+        "E35",
+        "E36",
+        "E52",
+        "E50",
+        "E77",
+        "E78",
+        "E34",
+        "E93",
+        "E94"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "Judge 分数不是客户效果、真理或生产门禁替代；历史总评仍 needs_review\n并非对全数据库自动判真；仅已观察联系人且受读取上限；ID 覆盖不证明语义或业务完成；Langfuse 分数是 CRM Eval 镜像。\n并非对全数据库自动判真；仅已观察联系人且受读取上限；ID 覆盖不证明语义或业务完成；Langfuse 分数是 CRM Eval 镜像。\n只核允许字段当次观察，不证明任意自由文本或当前 CRM 行未变化；Judge 不是业务真理或生产门禁，缓存不是自动优化。"
+    },
+    {
+      "id": "candidate-AR04",
+      "capability": "上下文权威分层与当前客户消息的时序优先级",
+      "evidence_ids": [
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E89",
+        "E90"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "不证明自动长期记忆抽取；WeKnora 生成硬预算/完整发布人审未验收；checkpoint revision 不是 Workbench CAS 写入能力\n本次仅增强外置服务证据，沿用原候选组织政策/checkpoint 证据；不把 Mem0/WeKnora 全部上游功能算成 CRM 自研。\n本次仅增强外置服务证据，沿用原候选组织政策/checkpoint 证据；不把 Mem0/WeKnora 全部上游功能算成 CRM 自研。\n提示契约不保证服从；条件提醒仅 email，不能扩大为所有空字段；不等于 checkpoint CAS。"
+    },
+    {
+      "id": "candidate-AR05",
+      "capability": "运行、发送证据与业务验收的分层审计",
+      "evidence_ids": [
+        "E34",
+        "E35",
+        "E36",
+        "E52",
+        "E44",
+        "E50",
+        "E77",
+        "E91",
+        "E92"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "Judge 分数不是准确率或商业提升；业务验收是具体契约而非通用智能判断；历史总体结果仍 needs_review，当前没有重跑\n运行样本为本机合成历史；不是 Langfuse 自动优化、自训练或外部评测平台自动发起的闭环。\n运行样本为本机合成历史；不是 Langfuse 自动优化、自训练或外部评测平台自动发起的闭环。\n发送核验只证明本地账本/CRM 一致，不证明客户阅读；有限契约不涵盖自由文本验收；人工认可不是独立事实。真实渠道未验收，普通 Workbench 外发仍缺接线。"
+    },
+    {
+      "id": "candidate-BE06",
+      "capability": "外置开源服务的安装绑定与组织启用契约",
+      "evidence_ids": [
+        "E55",
+        "E30",
+        "E34",
+        "E79",
+        "E80"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "不代表任意第三方已联通；不可把仓库配置例子当现网配置\n不是全服务 SSRF/供应商 ACL 认证；共享数据库资源仍会竞争；Mem0 user_id 不是独立 ACL，Langfuse metadata 也不是 ACL。\n不是全服务 SSRF/供应商 ACL 认证；共享数据库资源仍会竞争；Mem0 user_id 不是独立 ACL，Langfuse metadata 也不是 ACL。"
+    },
+    {
+      "id": "candidate-BE09",
+      "capability": "外部记忆未知写入与隐私清理对账",
+      "evidence_ids": [
+        "E30",
+        "E81",
+        "E82"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "本地安全等待窗口不是远端完结证明，依赖人工确认；不保证 exactly-once 或自动补偿；当前检索删除不等于向量历史、导出和备份擦除；历史真实联调覆盖正常删除，未知/迟到窗口只有代码及契约测试存在，本次未重跑。"
+    },
+    {
+      "id": "candidate-BE10",
+      "capability": "外置服务投递的独立消费通道与有界降级",
+      "evidence_ids": [
+        "E83",
+        "E84",
+        "E30",
+        "E34",
+        "E85",
+        "E19",
+        "E79"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "消费批次隔离不是资源完全隔离，仍共用数据库、进程和基础设施；无吞吐/SLA/长期故障注入验收；本地 enqueue 仍可能失败丢观测，不能承诺遥测永不丢失；HTTP ack 不等于目标落库。"
+    },
+    {
+      "id": "candidate-AR02",
+      "capability": "取消、晚到结果与未知写入的故障语义",
+      "evidence_ids": [
+        "E11",
+        "E12",
+        "E13",
+        "E22",
+        "E23"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "普通 Workbench 未传客户 lane；其租约检查与部分 Run 写入是分开请求，存在检查后状态变化窗口，不保证全部状态写入都有事务内 CAS/fence；外部 exactly-once、撤回已发请求和严格 provider 预算均不成立\n协作式取消不能撤回已发请求；租约检查与部分写入分离，不是全局原子 fencing 或外部 exactly-once；普通 Workbench 外发尚未闭合。"
+    },
+    {
+      "id": "candidate-AG04",
+      "capability": "跨 Mission 续跑与专家调用的累计预算",
+      "evidence_ids": [
+        "E20",
+        "E26",
+        "E53",
+        "E50",
+        "E86",
+        "E87",
+        "E22"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "不是每次 provider 请求前的硬成本预留；单次请求、specialist、resume 聚合可能超剩余额度；不写绝不超预算\n无请求级原子额度预留，单次生成仍可超余额；并发入口不能保证全局硬预算；不是任意深度子树聚合。"
+    },
+    {
+      "id": "candidate-AR03",
+      "capability": "带来源版本的协作证据与可解释冲突",
+      "evidence_ids": [
+        "E24",
+        "E25",
+        "E27",
+        "E22",
+        "E50",
+        "E88"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "父流程受控写入只指此 Agent 协作拓扑，不是整个 CRM 的全局单写者；普通 Workbench 外发未闭合，严格跨子运行预算未证明；历史多 Agent partial/needs_review\nparent_only 仅协作拓扑，不是全 CRM 单写者；attempt 条件未覆盖全部 runtime_state/业务写；hash claims 不证明所有文本已匿名化。"
+    },
+    {
+      "id": "candidate-EV01",
+      "capability": "脱敏失败样本、独立期望事实与版本化回归",
+      "evidence_ids": [
+        "E35",
+        "E36",
+        "E52",
+        "E95",
+        "E96"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "测试源码已存在，本次未运行 CRM 单测；未证明自动优化或评测数据已全量接入 CI\nreal_run 指已存脱敏 fixture provenance，不是本次模型运行；无自动训练、改 prompt 或上线证据，不能写提升率/生产准确率。"
+    },
+    {
+      "id": "candidate-AG13",
+      "capability": "客户入站驱动 Mission 接续与歧义复核",
+      "evidence_ids": [
+        "E97",
+        "E98",
+        "E99",
+        "E57",
+        "E100"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "只支持文本唤醒；歧义返回 false，普通渠道后续仍可能执行，不能说全局禁止回复；客户回复不是授权或成功；并发/真实渠道验收未执行。"
+    },
+    {
+      "id": "candidate-AG14",
+      "capability": "负责人改方向与进入模型上下文的持久确认",
+      "evidence_ids": [
+        "E101",
+        "E43",
+        "E102",
+        "E103",
+        "E19",
+        "E22",
+        "E104"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "只证明进入模型上下文，不证明理解/服从/业务达成；不是原 Pi turn 即时 steering，也不等于发送审批。Fence 仅参与锁协议的路径，自动 CRM action 不在同 SQL 业务写事务，不是全局隔离。"
+    },
+    {
+      "id": "candidate-OP03",
+      "capability": "CI 检查、人工发布与版本来源",
+      "evidence_ids": [
+        "E65",
+        "E66",
+        "E105",
+        "E106",
+        "E107"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "流水线定义为静态证据；本次未运行；不是每次提交自动生产部署；镜像启动不等于真实业务健康\n本轮未执行 CI、构建、推送、版本切割或上线；PR 不推送镜像。release.yml 的 push-only 打标签及后续核验在现有触发器下不可达，不能声称合并自动打标签、自动推镜像或自动生产部署。tag 来源检查应限定到实际条件路径。"
+    },
+    {
+      "id": "candidate-FS07",
+      "capability": "风险派生状态与业务编辑隔离",
+      "evidence_ids": [
+        "E108",
+        "E109",
+        "E110",
+        "E111"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "静态机制证据，未运行 worker 或界面；风险是规则分类，不是预测模型，提案出生不等于客户已被触达。源码注释中的事故与数量不能当作本人量化成果。"
+    },
+    {
+      "id": "candidate-FS08",
+      "capability": "可引用评分与稳定分档",
+      "evidence_ids": [
+        "E112",
+        "E113",
+        "E114",
+        "E115"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "公式与阈值是产品约定，未做预测校准，不能称成交概率准确率提升；本轮没有运行计算、数据库约束或 UI。checkpoint 不代表所有资格字段具有同类来源。"
+    },
+    {
+      "id": "candidate-FS09",
+      "capability": "固定预约网格与保守占用",
+      "evidence_ids": [
+        "E116",
+        "E117"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "只证明生成和占用判定，不宣称跨系统原子预约或彻底杜绝重复预约；未联调 Google、并发预约或 UI。当前不支持跨午夜窗口。主动 disconnected 不同于系统失效状态，不能称所有断开均占用。"
+    },
+    {
+      "id": "candidate-FS10",
+      "capability": "声明式扩展的版本与组织激活协议",
+      "evidence_ids": [
+        "E118",
+        "E119",
+        "E120",
+        "E121",
+        "E122"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "不是可执行插件沙箱、任意代码市场或完整 SDK；扩展 revert 是一步历史指针交换，不是 CRM 自动回滚。权限改变时需拒绝切换。本轮未运行并发/数据库测试或真实下载。"
+    },
+    {
+      "id": "candidate-OP04",
+      "capability": "共存部署的拓扑与所有权预检",
+      "evidence_ids": [
+        "E68",
+        "E123"
+      ],
+      "implementation": "implemented_limited",
+      "wiring": "Fixed-commit code and referenced consumers inspected",
+      "tested": "Test code/history if cited; not rerun this request",
+      "demo": "No new demo executed",
+      "integration": "Historical local synthetic scope only where separately recorded",
+      "business_acceptance": "Not production or customer acceptance",
+      "ownership": "unconfirmed",
+      "planned_or_missing": "静态脚本证据，未运行 Docker、安装、更新或上线。显式接管可越过拒绝；degraded 允许可选服务未配置，不保证业务健康。不是原子部署、零停机或自动回滚。"
+    }
+  ]
+}

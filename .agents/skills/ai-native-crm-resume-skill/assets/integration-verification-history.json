@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-10-07",
+  "baseline_commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+  "reports": [
+    {
+      "id": "H-SQL-MEMORY",
+      "kind": "historical_report",
+      "path": "docs/testing/agent-services-real-run-2026-10-03.md",
+      "date": "2026-10-03",
+      "stage": "未配置三平台的合成客户真实 Pi / 模型运行及修复复验",
+      "proved": "SQL 有确认事实但 Mem0 OFF 时工具遗漏；修复后联系人与会话观察 local/complete；独立 SQL 覆盖与新 rubric 识别历史遗漏；GET 恢复已存 Judge，无新增模型调用。",
+      "boundary": "平台当时未联通；第二次真实运行仍 partial/missing_material。单次 Judge 92 不是准确率。文档后续原始分数与系统复验可能不同，保留阶段而不选最高分。",
+      "commit_of_archived_report": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "sha256": "c18409b5c283ac84899bc5cb78baf02786b09dd5e780d2c6481b310f5d9f8f1b",
+      "rerun_in_this_audit": false
+    },
+    {
+      "id": "H-LOCAL-SERVICES",
+      "kind": "historical_report",
+      "path": "docs/testing/local-agent-services-connected-2026-10-03.md",
+      "date": "2026-10-03",
+      "stage": "随后本机三平台真实功能请求，pi-native-demo 合成资料",
+      "proved": "Mem0 真实 ONNX/pgvector 同步与搜索命中、401 鉴权及临时事实远端删除；WeKnora 实际 ingest/publish 后 CRM 返回当前原文可验证 Wiki；Langfuse OTLP 到本地 ClickHouse，Observations API v2 / Scores API v3 回读，input/output 为空。",
+      "boundary": "inspect；无真实客户渠道发送或商机修改；仍 partial/missing_material、总体 needs_review，Judge 86 不覆盖确定性结果。Wiki 配置页数上限未落实；真实运行总评81仅历史样本。全量单测本阶段未全通过；不升级为当前在线/生产验收。",
+      "commit_of_archived_report": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "sha256": "917b0794979fc3fc57f7dfa90be01be3015197ad11c66256c0ea8537b464f61e",
+      "rerun_in_this_audit": false
+    }
+  ],
+  "scope": "Archived report facts, no new live execution"
+}

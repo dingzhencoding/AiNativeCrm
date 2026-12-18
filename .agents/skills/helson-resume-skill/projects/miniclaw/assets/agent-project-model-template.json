@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "project_id": "miniclaw",
+  "target_role": "Agent 应用工程师",
+  "scenario": "base",
+  "artifacts": [
+    {
+      "id": "artifact-miniclaw-001",
+      "support_points": ["R15"],
+      "agent_layer": "Harness",
+      "core_concept": "Context Engineering",
+      "problem": "静态上下文与能力描述容易超过模型窗口并降低可解释性。",
+      "implementation": "使用分段 PromptPlan 组装身份、工作规则、能力与上下文，并执行预算检查。",
+      "artifact": "PromptPlan 与上下文预算控制模块",
+      "artifact_evidence": ["R15", "W12 / source analysis"],
+      "effect": "使上下文组成、预算与超限处理路径可检查。",
+      "ownership": "unknown",
+      "artifact_status": "Implemented",
+      "scenario": "base",
+      "project_source": "Miniclaw source analysis",
+      "scope_boundary": "AGENTS 是声明性规则，不是可执行编排引擎；Memory 不是向量 RAG。",
+      "interview_artifact": ["PromptPlan 结构", "预算检查逻辑", "相关测试"],
+      "agent_relevance": "agent_core"
+    }
+  ],
+  "coverage": {
+    "knowledge_tool": "weak",
+    "harness": "covered",
+    "runtime_or_memory": "absent",
+    "eval": "absent",
+    "workflow": "not_applicable"
+  }
+}

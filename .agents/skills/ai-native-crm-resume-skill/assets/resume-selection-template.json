@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "stage": "draft",
+  "role": "agent",
+  "target_jd": null,
+  "length_constraint": null,
+  "role_assumption": "默认纯 Agent 三层，AI 全栈增加产品与交付",
+  "title": "AI Native CRM｜填写选定范围",
+  "introduction": {
+    "text": "说明用户场景、问题、系统用途、任务链与交付结果，范围与事实及贡献一致",
+    "claim_ids": [],
+    "ownership_claim_ids": []
+  },
+  "contribution_note": "个人贡献待确认",
+  "bullets": [],
+  "review": {
+    "single_bullets": "待审查",
+    "whole_project": "待审查",
+    "release_blocker": "待补证据与贡献"
+  },
+  "selection_lens": "data_harness_evo",
+  "architecture_axes": [],
+  "selection_rationale": "填写入选点的架构价值：决策、取舍、不变量、失败语义和证据深度；不按框架或功能数量选点",
+  "writing_contract": "star-v1",
+  "bullet_record_template": {
+    "candidate_ids": [],
+    "claim_ids": [],
+    "ownership_claim_ids": [],
+    "summary_title": "能力与业务对象",
+    "narrative_role": "主要证明什么",
+    "dominant_signal": "architecture_decision",
+    "star_semantics": {
+      "situation": "业务/运行情境",
+      "task": "待解决问题/目标",
+      "action": "技术动作/关键机制",
+      "result": "可核验结果"
+    },
+    "implementation_anchors": [
+      "具体状态或模块一",
+      "具体状态或模块二"
+    ],
+    "text": "**能力与业务对象**：连续 STAR 正文，不显示四段标签。",
+    "metric_ids": [],
+    "agent_layer": "data"
+  },
+  "scope_kind": "whole_project",
+  "declared_scope": "CRM Agent 数据、受控执行和评测闭环；个人贡献待确认"
+}

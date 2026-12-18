@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "project": "AI Native CRM",
+  "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331",
+  "positioning": {
+    "target_scenario": "跨境商家客户经营：WhatsApp 对外客户沟通、飞书对内协作",
+    "basis": "用户指定的求职叙事场景；不是已有付费客户、生产部署或市场规模证明",
+    "repository_origin": "继承的 self-hosted、多租户 CRM 代码；个人新增与继承边界待确认"
+  },
+  "workflow": [
+    {
+      "step": "客户/线索→商机",
+      "status": "implemented_limited",
+      "evidence_ids": [
+        "E05",
+        "E06",
+        "E02"
+      ],
+      "limit": "对象和 API/UI 存在，不代表所有转换入口已完整验收"
+    },
+    {
+      "step": "WhatsApp 会话→CRM 消息",
+      "status": "implemented_limited",
+      "evidence_ids": [
+        "E03",
+        "E14",
+        "E15"
+      ],
+      "limit": "配置和渠道真实状态决定可用性；未执行真实客户消息验收"
+    },
+    {
+      "step": "商机分析→Agent 结果",
+      "status": "implemented_limited",
+      "evidence_ids": [
+        "E19",
+        "E22",
+        "E24",
+        "E35"
+      ],
+      "limit": "真实历史样本完成/partial 与 needs_review 分开"
+    },
+    {
+      "step": "客户→版本化跟进",
+      "status": "implemented_limited",
+      "evidence_ids": [
+        "E07",
+        "E08",
+        "E17"
+      ],
+      "limit": "部分 UI、导航和所有节点的覆盖不能假设"
+    },
+    {
+      "step": "内部协作→受限续跑",
+      "status": "interface_only_live_unverified",
+      "evidence_ids": [
+        "E37",
+        "E39",
+        "E40",
+        "E43"
+      ],
+      "limit": "飞书真实企业联调未验收；内部事实不是批准"
+    },
+    {
+      "step": "普通 Workbench→审批→WhatsApp 外发",
+      "status": "disconnected",
+      "evidence_ids": [
+        "E22",
+        "E23",
+        "E16"
+      ],
+      "limit": "start/resume candidates=[]；有消费者与 assisted 路径不代表普通 Workbench 生产者连通"
+    }
+  ],
+  "dimensions": {
+    "frontend": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Radix UI",
+      "TanStack Query",
+      "React Hook Form",
+      "Zod",
+      "React Flow",
+      "Recharts",
+      "Kanban"
+    ],
+    "backend": [
+      "Node.js",
+      "Next.js Route Handlers",
+      "Worker / cron",
+      "PostgreSQL",
+      "Supabase Auth / Storage / Realtime",
+      "RLS / roles",
+      "Redis 辅助基础设施",
+      "SQL durable queue / lease"
+    ],
+    "agent": [
+      "Pi Agent Core / Pi AI 0.86.1",
+      "Model Gateway / BYOK",
+      "CRM MCP tools",
+      "read-only specialists",
+      "Harness / approval / recovery / cancellation / idempotency / Eval"
+    ],
+    "knowledge": [
+      "published organization memory",
+      "service-scoped customer checkpoints",
+      "SQL confirmed facts / optional Mem0 ranking",
+      "WeKnora company Wiki",
+      "pgvector RAG / exact citations"
+    ],
+    "quality": [
+      "SQL runtime trace / optional Langfuse projection",
+      "deterministic Eval / semantic Judge",
+      "pnpm / Docker Compose / migrations",
+      "Vitest / Testing Library / Playwright / tsc / ESLint"
+    ]
+  },
+  "stack_evidence": [
+    "E46",
+    "E48",
+    "E49"
+  ],
+  "stack_limit": "package.json 证明声明依赖；功能使用必须另查调用链。OpenAI/Anthropic/Google provider 不等于三家全部已集成验收。Redis 不是 SQL queue 的替代描述。",
+  "resume_default_lens": "data_harness_evo_with_fullstack_delivery",
+  "architecture_layers": [
+    {
+      "layer": "Pi execution kernel",
+      "responsibility": "模型调用、Agent loop、工具执行协议",
+      "evidence_ids": [
+        "E19",
+        "E20"
+      ]
+    },
+    {
+      "layer": "CRM business Harness",
+      "responsibility": "组织/客户作用域、工具效果与授权、上下文权威、结果与评估",
+      "evidence_ids": [
+        "E22",
+        "E23",
+        "E27",
+        "E28",
+        "E35"
+      ]
+    },
+    {
+      "layer": "Durable task runtime",
+      "responsibility": "SQL job 领取、lease、重试、持久 Run 状态与受限恢复",
+      "evidence_ids": [
+        "E11",
+        "E12",
+        "E13",
+        "E22"
+      ]
+    }
+  ],
+  "architecture_candidate_ids": [
+    "AR01",
+    "AR02",
+    "AR03",
+    "AR04",
+    "AR05",
+    "AR06"
+  ],
+  "backend_architecture_candidate_ids": [
+    "BA01",
+    "BA02",
+    "BA03",
+    "BA04",
+    "BA05"
+  ],
+  "frontend_positioning": "支撑完整产品交付；按 JD 和真实个人贡献进入主线，不以 CRUD/依赖数量抢占架构叙事",
+  "resume_directions": [
+    "agent",
+    "fullstack"
+  ],
+  "resume_layer_order": [
+    "data",
+    "harness",
+    "evo"
+  ],
+  "fullstack_delivery_candidate_ids": [
+    "OP01",
+    "OP02",
+    "OP03",
+    "OP04"
+  ],
+  "point_bank_revision": "2026-10-07-codewiki-point-bank",
+  "point_bank_workflow": [
+    "CodeWiki navigation",
+    "fixed source and consumer verification",
+    "stable candidate enrichment",
+    "role and contribution selection",
+    "STAR project draft"
+  ],
+  "external_open_source_services": {
+    "Pi Agent Core": "model and tool execution kernel; CRM owns business Harness",
+    "Mem0": "optional confirmed-memory projection and ranking; SQL owns authoritative facts",
+    "WeKnora": "authorized published Wiki retrieval; CRM owns source allow-list and current evidence validation",
+    "Langfuse": "sanitized runtime and existing Eval projection; SQL owns runtime facts"
+  },
+  "candidate_layer_groups": {
+    "data": [
+      "AG08",
+      "AG09",
+      "AG10",
+      "DL01",
+      "DL02"
+    ],
+    "harness": [
+      "AR01",
+      "AR02",
+      "AR03",
+      "AR04",
+      "AR06",
+      "BA01",
+      "BA02",
+      "BA03",
+      "BA04",
+      "BA05",
+      "BE01",
+      "BE02",
+      "BE03",
+      "BE04",
+      "BE05",
+      "BE06",
+      "BE07",
+      "AG01",
+      "AG02",
+      "AG03",
+      "AG04",
+      "AG05",
+      "AG06",
+      "AG07",
+      "IM01",
+      "IM02",
+      "IM03",
+      "IM04",
+      "GW01",
+      "BE09",
+      "BE10",
+      "AG13",
+      "AG14"
+    ],
+    "evo": [
+      "AR05",
+      "AG11",
+      "AG12",
+      "QA01",
+      "QA02",
+      "EV01"
+    ],
+    "product": [
+      "FS01",
+      "FS02",
+      "FS03",
+      "FS04",
+      "FS05",
+      "FS06",
+      "FS07",
+      "FS08",
+      "FS09",
+      "FS10"
+    ],
+    "delivery": [
+      "BE08",
+      "OP01",
+      "OP02",
+      "OP03",
+      "OP04"
+    ]
+  }
+}

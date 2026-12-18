@@ -1,0 +1,18 @@
+{
+  "id": "OWN-001",
+  "kind": "ownership",
+  "status": "unconfirmed",
+  "statement": null,
+  "candidate_ids": [],
+  "user_verbatim": null,
+  "source": null,
+  "confirmed_at": null,
+  "scope": {
+    "designed": [],
+    "implemented": [],
+    "modified": [],
+    "tested": [],
+    "inherited_or_others": []
+  },
+  "note": "仅在用户明确确认具体范围后改为 confirmed。不要从 repo owner 或 Git author 推断。"
+}

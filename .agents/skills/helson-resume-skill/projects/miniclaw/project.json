@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "project_id": "miniclaw",
+  "display_name": "MiniClaw",
+  "aliases": ["Miniclaw", "mini-claw", "小龙虾", "自托管多渠道 Agent 工作台"],
+  "source": {
+    "archive": "references/miniclaw-main.zip",
+    "root_directory": "miniclaw-main/",
+    "sha256": "d7f4024669d15385997e43b614234b2239dd16a679d9ec704053e7d19ac829ff",
+    "snapshot_date": "2026-08-18",
+    "source_commit": "3ff1c8d6a0707f4a9f0957ff411758e5e141583a"
+  },
+  "entrypoints": [
+    "src/index.ts",
+    "container/agent-runner/src/pi-index.ts",
+    "container/agent-runner/src/runtime/pi/pi-runner.ts",
+    "src/channel-turn-runtime.ts",
+    "src/channel-outbox-delivery.ts",
+    "src/memory-service.ts"
+  ],
+  "references": {
+    "profile": "project-profile.md",
+    "technical_boundaries": "technical-boundaries.md",
+    "resume_points": "references/resume-points.md",
+    "candidate_menu_guidance": "references/candidate-menu-guidance.md",
+    "interview_qa": "references/interview-qa.md",
+    "code_index": "references/codewiki-index.md",
+    "combo_plans": "references/combo-plans.md",
+    "scenario_architecture": "references/scenario-architecture.md",
+    "evidence_navigation": "references/evidence-navigation.md",
+    "source_driven_qa": "references/source-driven-qa.md",
+    "source_manifest": "assets/source-manifest.json",
+    "model_template": "assets/agent-project-model-template.json"
+  },
+  "support_point_namespaces": {
+    "R": 27,
+    "H": 9,
+    "RT": 5,
+    "S": 5
+  },
+  "agent_layers": ["External Knowledge", "Harness", "Runtime", "Memory", "Eval", "Workflow"],
+  "scenario_overrides": {},
+  "validators": []
+}

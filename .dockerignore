@@ -1,0 +1,35 @@
+# Reduz o contexto de build e — crítico — mantém segredos fora da imagem.
+# Sem isto o `next build` carregaria .env.local e embutiria/vazaria segredos.
+node_modules
+.next
+.git
+.env
+.env.*
+test-results
+tests
+playwright.config.ts
+*.png
+*.log
+.lina
+docs
+# lib/ontology/versions.ts importa este snapshot em build-time; sem a exceção
+# o `next build` falha com "Module not found" (medido na VPS, 2026-11-18).
+!docs/audits/ontology-32/snapshot-v1.json
+tasks
+scratchpad
+.vercel
+# Harness de sessão de IA (skills, hooks, config de CLI): não é código de
+# runtime e entrava inteiro na imagem do worker (`COPY . .`).
+.claude
+.agents
+.agent
+.codex
+.cursor
+.opencode
+.specs
+.changes
+
+# Artefatos locais de QA não fazem parte do runtime.
+evidence
+.superpowers
+*.tsbuildinfo

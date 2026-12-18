@@ -1,0 +1,7 @@
+interface:
+  display_name: "Helson Resume"
+  short_description: "AI Agent 项目证据、简历、模板与面试闭环"
+  brand_color: "#2458B8"
+  default_prompt: "Use $helson-resume-skill to turn my verified AI Agent project evidence into a Chinese resume and interview plan."
+policy:
+  allow_implicit_invocation: true

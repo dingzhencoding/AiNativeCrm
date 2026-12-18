@@ -1,0 +1,9 @@
+{
+  "schema_version": 2,
+  "profile": {
+    "candidate_id": "candidate-local-id",
+    "target_roles": ["AI Agent 应用工程师"],
+    "updated_at": "2026-09-19"
+  },
+  "claims": []
+}

@@ -1,0 +1,1357 @@
+{
+  "schema_version": 1,
+  "stage": "draft",
+  "role": "fullstack",
+  "target_jd": null,
+  "length_constraint": "项目经历审阅详稿；后续按 JD 和归因压缩",
+  "role_assumption": "AI 全栈：data/harness/evo 核心，结合工作台、可解释评分与容器及受控发布",
+  "title": "AI Native CRM｜跨境客户分析与受控跟进",
+  "introduction": {
+    "text": "面向通过 WhatsApp 沟通客户、借助飞书协同内部同事的跨境销售，项目将客户档案、商机进展、人工确认的偏好和公司产品资料纳入客户分析工作流。销售需要在分散资料中判断下一步，同时面对知识改版、长任务状态与界面反馈不一致等问题。系统以客户范围和授权工具读取事实，由 Agent 生成可复核分析，在工作台展示运行记录与评估，并以带来源的客户评分辅助跟进判断。模型执行、CRM 事实权威和业务接受条件各自保留，外置开源服务提供检索与观测能力，产品界面和容器交付承接其使用与运维。",
+    "claim_ids": [
+      "T-DL01",
+      "T-AG10",
+      "T-AR01",
+      "T-AG08",
+      "T-AG11",
+      "T-AG12",
+      "T-EV01",
+      "T-FS06",
+      "T-FS08",
+      "T-OP01",
+      "T-OP02",
+      "T-OP03"
+    ],
+    "ownership_claim_ids": []
+  },
+  "contribution_note": "这是固定源码基线的项目级审阅稿，个人贡献与 JD 未确认；动作句描述项目实现，不证明本人主导或覆盖全部模块。",
+  "bullets": [
+    {
+      "candidate_ids": [
+        "DL01"
+      ],
+      "claim_ids": [
+        "T-DL01"
+      ],
+      "ownership_claim_ids": [],
+      "summary_title": "MCP 与客户数据入口",
+      "narrative_role": "避免内部 Agent 与外部工具入口形成两套授权和领域逻辑。",
+      "dominant_signal": "architecture_decision",
+      "star_semantics": {
+        "situation": "销售分析需要跨客户档案、商机和知识读取事实。",
+        "task": "避免内部 Agent 与外部工具入口形成两套授权和领域逻辑。",
+        "action": "客户档案和商机分散在多个接口，模型调用又必须保持组织权限。将 MCP 与 Agent 运行时接到共享领域 handler，以 Zod 参数约束和 Scope／Role 校验装配工具，并按已发布清单限制可调用范围，让同一客户查询沿用一致的授权、返回与审计契约。",
+        "result": "形成可授权、可审计的 CRM 工具入口，避免外部 MCP 与内部 Agent 各自维护一套领域逻辑"
+      },
+      "implementation_anchors": [
+        "lib/mcp/server.ts：createMcpServer / Scope、Role 和工具审计",
+        "lib/ai/runtime/tools.ts：pickToolsFromMcp 共享领域 handler"
+      ],
+      "text": "**MCP 与客户数据入口**：客户档案和商机分散在多个接口，模型调用又必须保持组织权限。将 MCP 与 Agent 运行时接到共享领域 handler，以 Zod 参数约束和 Scope／Role 校验装配工具，并按已发布清单限制可调用范围，让同一客户查询沿用一致的授权、返回与审计契约。",
+      "metric_ids": [],
+      "agent_layer": "data",
+      "evidence_ids": [
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E56"
+      ],
+      "limitations": "仅核实 MCP 与共享 handler；未核实 Agent 数据 CLI；不证明每个 handler 所有资源均已完整验收",
+      "source_anchors": [
+        {
+          "evidence_id": "E58",
+          "path": "app/api/mcp/route.ts",
+          "symbol": "async function handle(",
+          "sha256": "b88488d0e2a0db97d30607398a496fa9364132f42b344167a85b7d4f1fdb9353",
+          "claim_line_ranges": [
+            [
+              1,
+              74
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E59",
+          "path": "lib/mcp/server.ts",
+          "symbol": "export function createMcpServer",
+          "sha256": "471852d6b6bec346008c05c16ec7d750ccc458bccf8490f10e4e2138f3b68eb8",
+          "claim_line_ranges": [
+            [
+              1,
+              122
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E60",
+          "path": "lib/mcp/auth.ts",
+          "symbol": "export async function validateBearerToken",
+          "sha256": "b5231b26821a1a63837cdcaad1cb45f812d9741f5bed3ee07e27ad0c5b7c9f8d",
+          "claim_line_ranges": [
+            [
+              1,
+              213
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E61",
+          "path": "lib/ai/runtime/tools.ts",
+          "symbol": "pickToolsFromMcp",
+          "sha256": "618b3543771bba946a32b7b25298607259ed6045a87bdab7758469e6a8ced0d2",
+          "claim_line_ranges": [
+            [
+              1,
+              311
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E56",
+          "path": "lib/agent-engine/edge/crm/mcp-tools.ts",
+          "symbol": "buildMcpTurnTools",
+          "sha256": "0842801562dd8d0e7e27cebc43e1a20dce9b06d9148a9cd474e6b929c34493f1",
+          "claim_line_ranges": [
+            [
+              1,
+              173
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_ids": [
+        "AG10"
+      ],
+      "claim_ids": [
+        "T-AG10"
+      ],
+      "ownership_claim_ids": [],
+      "summary_title": "WeKnora 与可撤回的产品依据",
+      "narrative_role": "防止历史检索内容继续充当当前有效且授权的依据。",
+      "dominant_signal": "failure_handling",
+      "star_semantics": {
+        "situation": "销售引用公司产品资料时，知识可能已改版或撤回。",
+        "task": "防止历史检索内容继续充当当前有效且授权的依据。",
+        "action": "接入 WeKnora 的 Wiki 检索与原页读取，为产品分析提供公司资料；CRM 同时核对组织知识库白名单和 Agent 授权集合，记录观察页面的版本与来源清单，并在重新展示证据时复验当前资料。撤回、改版或无法核实的材料退出引用，产品依据与报价批准保留明确边界。",
+        "result": "失效、撤回、版本变化或无法核验的 Wiki 证据被省略，而不是从历史正文恢复授权。"
+      },
+      "implementation_anchors": [
+        "lib/ai/integrations/weknora.ts：searchCompanyWiki / page_version 与来源 manifest",
+        "lib/ai/integrations/weknora.ts：readCompanyWikiEvidence 当前授权和来源复验"
+      ],
+      "text": "**WeKnora 与可撤回的产品依据**：接入 WeKnora 的 Wiki 检索与原页读取，为产品分析提供公司资料；CRM 同时核对组织知识库白名单和 Agent 授权集合，记录观察页面的版本与来源清单，并在重新展示证据时复验当前资料。撤回、改版或无法核实的材料退出引用，产品依据与报价批准保留明确边界。",
+      "metric_ids": [],
+      "agent_layer": "data",
+      "evidence_ids": [
+        "E33",
+        "E55",
+        "E50",
+        "E76"
+      ],
+      "limitations": "未证明自动生成/发布全闭环；Wiki 硬生成预算及完整发布审批尚未验收\n不是重建 WeKnora/自动上传/自动生成发布系统；外部 KB 必须统一组织可见，事后过滤 citation 无法消除泄露；派生知识不构成报价/交期批准；生成页数/硬预算未验收。",
+      "source_anchors": [
+        {
+          "evidence_id": "E33",
+          "path": "lib/ai/integrations/weknora.ts",
+          "symbol": "searchCompanyWiki",
+          "sha256": "ebe9d08fa837a21db6fddb96d1491938abab2fee5d824772dd2f5f7eaa1851ce",
+          "claim_line_ranges": [
+            [
+              123,
+              244
+            ],
+            [
+              247,
+              305
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E55",
+          "path": "lib/ai/integrations/config.ts",
+          "symbol": "integrationBindings",
+          "sha256": "cbcf4b64447d408a926676ced6b81ba82904baf666a0546750b7dcad9cbb9066",
+          "claim_line_ranges": [
+            [
+              7,
+              96
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E50",
+          "path": "docs/testing/system-acceptance-fixes-2026-10-03.md",
+          "symbol": "## 结论",
+          "sha256": "1606173fe3551dda4379352c4954e3e50ecc530384769a34cd0c7b84d75b848b",
+          "claim_line_ranges": [
+            [
+              1,
+              71
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E76",
+          "path": "lib/mcp/tools/evolucao.ts",
+          "symbol": "crmSearchKnowledge",
+          "sha256": "a35a31e9b35822690d2bc393b4e4577932a51164e1183d779a21d7491082049a",
+          "claim_line_ranges": [
+            [
+              69,
+              133
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_ids": [
+        "AR01"
+      ],
+      "claim_ids": [
+        "T-AR01"
+      ],
+      "ownership_claim_ids": [],
+      "summary_title": "Pi Agent Core 与受控任务执行",
+      "narrative_role": "明确一次推理返回与完整业务任务之间的职责和完成条件。",
+      "dominant_signal": "architecture_decision",
+      "star_semantics": {
+        "situation": "客户分析同时涉及模型工具循环、业务权限和进程外任务状态。",
+        "task": "明确一次推理返回与完整业务任务之间的职责和完成条件。",
+        "action": "将客户分析拆为 Pi Agent Core 的模型与工具循环、CRM Harness 的客户作用域和工具效果约束，以及 SQL Worker 的领取、租约与任务状态管理。模型输出进入持久 Run 和结果记录，授权与恢复依据由 CRM 保留，避免把 SDK 的一次返回直接当作业务完成。",
+        "result": "模型调用逻辑不再等同于完整业务任务，状态与权限可以独立审查"
+      },
+      "implementation_anchors": [
+        "lib/agent-runtime/pi/runtime.ts：Pi runtime 与工具执行",
+        "lib/ai/agents/tool-effects.ts：工具效果分类",
+        "lib/ai/agents/workbench-start-job.ts：持久 Run / 作业执行"
+      ],
+      "text": "**Pi Agent Core 与受控任务执行**：将客户分析拆为 Pi Agent Core 的模型与工具循环、CRM Harness 的客户作用域和工具效果约束，以及 SQL Worker 的领取、租约与任务状态管理。模型输出进入持久 Run 和结果记录，授权与恢复依据由 CRM 保留，避免把 SDK 的一次返回直接当作业务完成。",
+      "metric_ids": [],
+      "agent_layer": "harness",
+      "evidence_ids": [
+        "E19",
+        "E20",
+        "E22",
+        "E23",
+        "E11",
+        "E13",
+        "E27"
+      ],
+      "limitations": "分层代码已存在；普通 Workbench 外发生产者仍未接通，不意味着所有执行/恢复路径完整验收",
+      "source_anchors": [
+        {
+          "evidence_id": "E19",
+          "path": "lib/agent-runtime/pi/runtime.ts",
+          "symbol": "export",
+          "sha256": "e04a471c96088f9e97116323f90a1d8806871fdbf0b119cd29b73236c9c3cf1b",
+          "claim_line_ranges": [
+            [
+              290,
+              301
+            ],
+            [
+              290,
+              349
+            ],
+            [
+              363,
+              394
+            ],
+            [
+              427,
+              451
+            ],
+            [
+              534,
+              552
+            ],
+            [
+              577,
+              589
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E20",
+          "path": "lib/agent-engine/edge/llm/run-model-call.ts",
+          "symbol": "runModelCall",
+          "sha256": "f089df721647dea3c62b90173ad8b9ae898a42ef8bf09972b1ed3b6081b8f91a",
+          "claim_line_ranges": [
+            [
+              552,
+              630
+            ],
+            [
+              717,
+              773
+            ],
+            [
+              775,
+              814
+            ],
+            [
+              817,
+              860
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E22",
+          "path": "lib/ai/agents/workbench-start-job.ts",
+          "symbol": "runWorkbenchStartJob",
+          "sha256": "0ca12cb9947939f35d203a4f55a93b37c1a038c8fe933766164287786230e791",
+          "claim_line_ranges": [
+            [
+              190,
+              235
+            ],
+            [
+              239,
+              253
+            ],
+            [
+              377,
+              427
+            ],
+            [
+              430,
+              447
+            ],
+            [
+              451,
+              456
+            ],
+            [
+              490,
+              500
+            ],
+            [
+              855,
+              910
+            ],
+            [
+              929,
+              980
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E23",
+          "path": "lib/ai/agents/run-resumed-workbench-turn.ts",
+          "symbol": "runResumedWorkbenchTurn",
+          "sha256": "5dad304e8611a4c066b0cd951becf3557a5c373064285f6f1ad252a18a46d18d",
+          "claim_line_ranges": [
+            [
+              1,
+              637
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E11",
+          "path": "lib/agent-engine/queue/queue.ts",
+          "symbol": "const CLAIM_SQL",
+          "sha256": "a88697fd75ede82f00697e7bc8d01580548607087da425da10c5c340e46ec2f4",
+          "claim_line_ranges": [
+            [
+              1,
+              480
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E13",
+          "path": "lib/ai/agents/workbench-job-lease.ts",
+          "symbol": "assertWorkbenchJobLease",
+          "sha256": "461a4eb38ec29ff1fa738a844971920a5206a44cbbda96c8f3d3204e60a9b57a",
+          "claim_line_ranges": [
+            [
+              6,
+              40
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E27",
+          "path": "lib/ai/agents/tool-effects.ts",
+          "symbol": "export",
+          "sha256": "95db29b1e3a91b8ee075b5f76cb254fc3c75588ae83ad522fece746ddee2137e",
+          "claim_line_ranges": [
+            [
+              1,
+              36
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_ids": [
+        "AG08"
+      ],
+      "claim_ids": [
+        "T-AG08"
+      ],
+      "ownership_claim_ids": [],
+      "summary_title": "Mem0 与客户确认事实管理",
+      "narrative_role": "使服务可用性不改变已经确认的客户事实是否存在。",
+      "dominant_signal": "failure_handling",
+      "star_semantics": {
+        "situation": "销售跨会话延续偏好时，外部记忆服务可能停用或失败。",
+        "task": "使服务可用性不改变已经确认的客户事实是否存在。",
+        "action": "为延续客户偏好接入 Mem0，将其限定为人工确认事实的可选投影和排序；SQL 保持事实权威，远端命中只有通过组织、客户标识及内容哈希核对才调整本地顺序，返回前再检查隐私资格并标明读取覆盖。Mem0 关闭或故障时保留本地事实，客户偏好也不会成为公司折扣政策。",
+        "result": "外部服务关闭/故障仍返回本地确认事实；读取覆盖独立于 provider 连通状态。"
+      },
+      "implementation_anchors": [
+        "lib/ai/integrations/mem0.ts：readConfirmedCustomerMemory SQL-first",
+        "lib/ai/integrations/mem0.ts：external_id / crm_hash / providerStatus / coverage"
+      ],
+      "text": "**Mem0 与客户确认事实管理**：为延续客户偏好接入 Mem0，将其限定为人工确认事实的可选投影和排序；SQL 保持事实权威，远端命中只有通过组织、客户标识及内容哈希核对才调整本地顺序，返回前再检查隐私资格并标明读取覆盖。Mem0 关闭或故障时保留本地事实，客户偏好也不会成为公司折扣政策。",
+      "metric_ids": [],
+      "agent_layer": "harness",
+      "evidence_ids": [
+        "E30",
+        "E29",
+        "E50"
+      ],
+      "limitations": "不宣称自动 LLM 记忆提取已验收；客户偏好不能升级成公司折扣或报价政策\n读取上限50、返回上限10是配置边界，不是完整读取所有事实；不自动抽取全部聊天；Mem0 user_id 不是 ACL；infer:false 仍可能发生 embedding 成本。",
+      "source_anchors": [
+        {
+          "evidence_id": "E30",
+          "path": "lib/ai/integrations/mem0.ts",
+          "symbol": "readConfirmedCustomerMemory",
+          "sha256": "4a44637cf01f9babe92482af0399ed2054010d67ec2933910c9863e913e2e9aa",
+          "claim_line_ranges": [
+            [
+              60,
+              128
+            ],
+            [
+              148,
+              187
+            ],
+            [
+              165,
+              308
+            ],
+            [
+              264,
+              308
+            ],
+            [
+              312,
+              394
+            ],
+            [
+              397,
+              418
+            ],
+            [
+              421,
+              458
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E29",
+          "path": "lib/agent-engine/agent/customer-memory.ts",
+          "symbol": "loadCustomerMemoryForConversation",
+          "sha256": "fa0f877465e7b5036b7f2d128e07d619e8061b2531c366e61527ea5bd0ba2606",
+          "claim_line_ranges": [
+            [
+              1,
+              167
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E50",
+          "path": "docs/testing/system-acceptance-fixes-2026-10-03.md",
+          "symbol": "## 结论",
+          "sha256": "1606173fe3551dda4379352c4954e3e50ecc530384769a34cd0c7b84d75b848b",
+          "claim_line_ranges": [
+            [
+              1,
+              71
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_ids": [
+        "AG11"
+      ],
+      "claim_ids": [
+        "T-AG11"
+      ],
+      "ownership_claim_ids": [],
+      "summary_title": "Langfuse 与安全运行观测",
+      "narrative_role": "提供外置可视化观测而不导出客户正文、工具内容和隐藏推理。",
+      "dominant_signal": "verification",
+      "star_semantics": {
+        "situation": "销售分析需要追查实际模型和工具耗时、用量及异常位置。",
+        "task": "提供外置可视化观测而不导出客户正文、工具内容和隐藏推理。",
+        "action": "在实际 Pi 模型流和工具执行边界记录状态、耗时与用量，由 CRM SQL 保存运行事实，再通过持久 outbox 向 Langfuse 投递脱敏白名单遥测。执行重试创建新 attempt，投递重试保留原标识；已保存 Eval 按输入指纹投影为分数，便于检查调用路径且无需再次触发 Judge。",
+        "result": "可回读父子调用与计量，导出复用既有 Eval，无额外 Judge 调用。"
+      },
+      "implementation_anchors": [
+        "lib/agent-runtime/pi/runtime.ts：streamFn / tool.execute 实际观测边界",
+        "lib/ai/integrations/langfuse.ts：beginLangfuseCall / projectLangfuseEvaluation / event_log"
+      ],
+      "text": "**Langfuse 与安全运行观测**：在实际 Pi 模型流和工具执行边界记录状态、耗时与用量，由 CRM SQL 保存运行事实，再通过持久 outbox 向 Langfuse 投递脱敏白名单遥测。执行重试创建新 attempt，投递重试保留原标识；已保存 Eval 按输入指纹投影为分数，便于检查调用路径且无需再次触发 Judge。",
+      "metric_ids": [],
+      "agent_layer": "evo",
+      "evidence_ids": [
+        "E34",
+        "E35",
+        "E55",
+        "E19",
+        "E20"
+      ],
+      "limitations": "drain 完成不等于 Langfuse 落库成功；历史回读是本机合成场景，不证明当前连通或生产运行\n不是使用 Langfuse 的自动评测/训练系统；HTTP delivered 不证明最终 ClickHouse 落库；不导出 prompt/outputs/args/results/exception/PII；未实现 Langfuse 全量删除协调与备份擦除。",
+      "source_anchors": [
+        {
+          "evidence_id": "E34",
+          "path": "lib/ai/integrations/langfuse.ts",
+          "symbol": "projectLangfuseRun",
+          "sha256": "7eab1f7ca91f494e6883bb27679feaff87474ac839fbc77688cac550a550d752",
+          "claim_line_ranges": [
+            [
+              140,
+              160
+            ],
+            [
+              140,
+              254
+            ],
+            [
+              300,
+              345
+            ],
+            [
+              301,
+              345
+            ],
+            [
+              301,
+              405
+            ],
+            [
+              408,
+              447
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E35",
+          "path": "lib/ai/evals/evaluate-run.ts",
+          "symbol": "export",
+          "sha256": "10366b334a9d979c442d721935ab9382ce5ba5977f23f185cd00d1578c5da327",
+          "claim_line_ranges": [
+            [
+              94,
+              121
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E55",
+          "path": "lib/ai/integrations/config.ts",
+          "symbol": "integrationBindings",
+          "sha256": "cbcf4b64447d408a926676ced6b81ba82904baf666a0546750b7dcad9cbb9066",
+          "claim_line_ranges": [
+            [
+              7,
+              96
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E19",
+          "path": "lib/agent-runtime/pi/runtime.ts",
+          "symbol": "export",
+          "sha256": "e04a471c96088f9e97116323f90a1d8806871fdbf0b119cd29b73236c9c3cf1b",
+          "claim_line_ranges": [
+            [
+              290,
+              301
+            ],
+            [
+              290,
+              349
+            ],
+            [
+              363,
+              394
+            ],
+            [
+              427,
+              451
+            ],
+            [
+              534,
+              552
+            ],
+            [
+              577,
+              589
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E20",
+          "path": "lib/agent-engine/edge/llm/run-model-call.ts",
+          "symbol": "runModelCall",
+          "sha256": "f089df721647dea3c62b90173ad8b9ae898a42ef8bf09972b1ed3b6081b8f91a",
+          "claim_line_ranges": [
+            [
+              552,
+              630
+            ],
+            [
+              717,
+              773
+            ],
+            [
+              775,
+              814
+            ],
+            [
+              817,
+              860
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_ids": [
+        "AG12",
+        "EV01"
+      ],
+      "claim_ids": [
+        "T-AG12",
+        "T-EV01"
+      ],
+      "ownership_claim_ids": [],
+      "summary_title": "结果核验与失败样本回归",
+      "narrative_role": "将运行完成、来源正确和语义评价分别核验，并为人工迭代保留反例。",
+      "dominant_signal": "verification",
+      "star_semantics": {
+        "situation": "分析有答案仍可能假引用、混淆商机字段或漏读确认事实。",
+        "task": "将运行完成、来源正确和语义评价分别核验，并为人工迭代保留反例。",
+        "action": "先用成功工具观察核对分析中的来源和字段断言，再独立进行语义 Judge；评价复用需匹配材料指纹和评测版本，高分不能覆盖确定性失败。将假引用、知识缺证和内部草稿泄漏等保留为脱敏回归样本，并用独立期望的确认事实 ID 检查记忆覆盖，为人工调整资料、工具或评测规则提供可复核依据。",
+        "result": "来源未观察、字段矛盾和语义复核可定位，旧报告受版本条件约束，语义高分不覆盖确定性 fail。；已有最小失败输入与预期结论可审查，供调整上下文、工具或 rubric 后回归；本次仅核测试源码，未执行。"
+      },
+      "implementation_anchors": [
+        "lib/ai/evals/evidence-provenance.ts：成功工具观察与 scalar assertions",
+        "lib/ai/evals/run-evaluation.ts：确定性 / semantic Judge 更严格 verdict",
+        "tests/agent-runtime/fixtures/workbench-eval-golden.ts：golden cases 与预期 finding codes"
+      ],
+      "text": "**结果核验与失败样本回归**：先用成功工具观察核对分析中的来源和字段断言，再独立进行语义 Judge；评价复用需匹配材料指纹和评测版本，高分不能覆盖确定性失败。将假引用、知识缺证和内部草稿泄漏等保留为脱敏回归样本，并用独立期望的确认事实 ID 检查记忆覆盖，为人工调整资料、工具或评测规则提供可复核依据。",
+      "metric_ids": [],
+      "agent_layer": "evo",
+      "evidence_ids": [
+        "E35",
+        "E36",
+        "E52",
+        "E50",
+        "E77",
+        "E78",
+        "E34",
+        "E93",
+        "E94",
+        "E95",
+        "E96"
+      ],
+      "limitations": "Judge 分数不是客户效果、真理或生产门禁替代；历史总评仍 needs_review\n并非对全数据库自动判真；仅已观察联系人且受读取上限；ID 覆盖不证明语义或业务完成；Langfuse 分数是 CRM Eval 镜像。\n只核允许字段当次观察，不证明任意自由文本或当前 CRM 行未变化；Judge 不是业务真理或生产门禁，缓存不是自动优化。\n测试源码已存在，本次未运行 CRM 单测；未证明自动优化或评测数据已全量接入 CI\nreal_run 指已存脱敏 fixture provenance，不是本次模型运行；无自动训练、改 prompt 或上线证据，不能写提升率/生产准确率。",
+      "source_anchors": [
+        {
+          "evidence_id": "E35",
+          "path": "lib/ai/evals/evaluate-run.ts",
+          "symbol": "export",
+          "sha256": "10366b334a9d979c442d721935ab9382ce5ba5977f23f185cd00d1578c5da327",
+          "claim_line_ranges": [
+            [
+              94,
+              121
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E36",
+          "path": "lib/ai/evals/semantic-judge.ts",
+          "symbol": "WORKBENCH_SEMANTIC_RUBRIC_REVISION",
+          "sha256": "dd9c28148161df9d51efb1b95391b006b19754d120afed90f7052d1ffdaebc23",
+          "claim_line_ranges": [
+            [
+              1,
+              228
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E52",
+          "path": "lib/ai/evals/memory-coverage.test.ts",
+          "symbol": "independent confirmed-memory coverage",
+          "sha256": "48649c2b832206daab97cca734124946ffcda32821f2398232790f99c174eaac",
+          "claim_line_ranges": [
+            [
+              16,
+              35
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E50",
+          "path": "docs/testing/system-acceptance-fixes-2026-10-03.md",
+          "symbol": "## 结论",
+          "sha256": "1606173fe3551dda4379352c4954e3e50ecc530384769a34cd0c7b84d75b848b",
+          "claim_line_ranges": [
+            [
+              1,
+              71
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E77",
+          "path": "app/api/v1/ai/workbench/runs/[id]/evaluation/route.ts",
+          "symbol": "confirmedMemoryExpectations",
+          "sha256": "888b53913e6e4008a85e4dc8e531e8f4186775cf956885d6bda4d241ba9d4b03",
+          "claim_line_ranges": [
+            [
+              150,
+              181
+            ],
+            [
+              181,
+              260
+            ],
+            [
+              300,
+              325
+            ],
+            [
+              301,
+              430
+            ],
+            [
+              346,
+              395
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E78",
+          "path": "lib/ai/evals/saved-semantic-review.ts",
+          "symbol": "matchingSavedSemanticReview",
+          "sha256": "c4cf913a70d0cb6248d24c98dbfc582baf3911df2085223518f9ac39753441cc",
+          "claim_line_ranges": [
+            [
+              4,
+              20
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E34",
+          "path": "lib/ai/integrations/langfuse.ts",
+          "symbol": "projectLangfuseRun",
+          "sha256": "7eab1f7ca91f494e6883bb27679feaff87474ac839fbc77688cac550a550d752",
+          "claim_line_ranges": [
+            [
+              140,
+              160
+            ],
+            [
+              140,
+              254
+            ],
+            [
+              300,
+              345
+            ],
+            [
+              301,
+              345
+            ],
+            [
+              301,
+              405
+            ],
+            [
+              408,
+              447
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E93",
+          "path": "lib/ai/evals/evidence-provenance.ts",
+          "symbol": "auditWorkbenchEvidenceProvenance",
+          "sha256": "26dcdf510654a7a254d0c076ad2b91a9c01ef65ff299dba8bda426eb7cd91120",
+          "claim_line_ranges": [
+            [
+              73,
+              138
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E94",
+          "path": "lib/ai/evals/run-evaluation.ts",
+          "symbol": "runAgentEvaluation",
+          "sha256": "389d5e3585100c8ed8a6818aa252409766bc65d5202ac41093e6bde9d733198b",
+          "claim_line_ranges": [
+            [
+              17,
+              76
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E95",
+          "path": "tests/agent-runtime/fixtures/workbench-eval-golden.ts",
+          "symbol": "WORKBENCH_EVAL_GOLDEN_CASES",
+          "sha256": "eadd5ecb500900459042fb42389b1d3c346b22c72d356431a8440d20bd1cd00d",
+          "claim_line_ranges": [
+            [
+              61,
+              95
+            ],
+            [
+              99,
+              135
+            ],
+            [
+              137,
+              230
+            ],
+            [
+              239,
+              319
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E96",
+          "path": "lib/ai/evals/golden-corpus.test.ts",
+          "symbol": "WORKBENCH_EVAL_GOLDEN_CASES",
+          "sha256": "7d893ab84ffa2ab27a5ad56280e04efdd6ab811156fab40a69f9a8eb488c55e3",
+          "claim_line_ranges": [
+            [
+              7,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_ids": [
+        "FS06"
+      ],
+      "claim_ids": [
+        "T-FS06"
+      ],
+      "ownership_claim_ids": [],
+      "summary_title": "智能工作台与运行状态呈现",
+      "narrative_role": "避免屏幕上的对话被误认为同一模型上下文，或把有文本误当任务完成。",
+      "dominant_signal": "workflow",
+      "star_semantics": {
+        "situation": "销售通过聊天式工作台提交分析并复核结果。",
+        "task": "避免屏幕上的对话被误认为同一模型上下文，或把有文本误当任务完成。",
+        "action": "为销售提交分析、查看工具观察和复核结果提供工作台交互，每次提交显式对应独立 Run，事件、提案、结果和评估沿运行标识关联。页面展示与后端执行事实分开，使某次分析的处理状态和评价有记录可查，也让聊天展示不再隐含共享上下文或业务已完成。",
+        "result": "界面不会成为运行完成/连续记忆的唯一证据"
+      },
+      "implementation_anchors": [
+        "app/api/v1/ai/workbench/runs/route.ts：POST 创建独立 Run",
+        "lib/ai/agents/workbench-start-job.ts：Run 事件、结果与评估记录"
+      ],
+      "text": "**智能工作台与运行状态呈现**：为销售提交分析、查看工具观察和复核结果提供工作台交互，每次提交显式对应独立 Run，事件、提案、结果和评估沿运行标识关联。页面展示与后端执行事实分开，使某次分析的处理状态和评价有记录可查，也让聊天展示不再隐含共享上下文或业务已完成。",
+      "metric_ids": [],
+      "agent_layer": "product",
+      "evidence_ids": [
+        "E51",
+        "E22",
+        "E35"
+      ],
+      "limitations": "每次发送创建独立 Run；不能写成自动多轮上下文或任意 ChatGPT 式连续会话",
+      "source_anchors": [
+        {
+          "evidence_id": "E51",
+          "path": "app/api/v1/ai/workbench/runs/route.ts",
+          "symbol": "POST",
+          "sha256": "a2f54cfe3f12b1622d4dc81f9b2514b925a2d57a30201ed730b5a0f856dd9676",
+          "claim_line_ranges": [
+            [
+              1,
+              320
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E22",
+          "path": "lib/ai/agents/workbench-start-job.ts",
+          "symbol": "runWorkbenchStartJob",
+          "sha256": "0ca12cb9947939f35d203a4f55a93b37c1a038c8fe933766164287786230e791",
+          "claim_line_ranges": [
+            [
+              190,
+              235
+            ],
+            [
+              239,
+              253
+            ],
+            [
+              377,
+              427
+            ],
+            [
+              430,
+              447
+            ],
+            [
+              451,
+              456
+            ],
+            [
+              490,
+              500
+            ],
+            [
+              855,
+              910
+            ],
+            [
+              929,
+              980
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E35",
+          "path": "lib/ai/evals/evaluate-run.ts",
+          "symbol": "export",
+          "sha256": "10366b334a9d979c442d721935ab9382ce5ba5977f23f185cd00d1578c5da327",
+          "claim_line_ranges": [
+            [
+              94,
+              121
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_ids": [
+        "FS08"
+      ],
+      "claim_ids": [
+        "T-FS08"
+      ],
+      "ownership_claim_ids": [],
+      "summary_title": "客户评分与可解释判断",
+      "narrative_role": "避免无依据分值、理由与算式不符及临界值反复变色误导判断。",
+      "dominant_signal": "architecture_decision",
+      "star_semantics": {
+        "situation": "销售依据冷暖分档安排客户跟进。",
+        "task": "避免无依据分值、理由与算式不符及临界值反复变色误导判断。",
+        "action": "将客户分值、解释和引用绑定到同一组确定性贡献因子；信号或可引用依据不足时清除旧分值，保留缺失语义。冷暖分档按相邻边界逐级应用迟滞，吸收临界值波动，使销售能够追问每项评分依据，客户状态也不会因一次微小重算反复跳变。",
+        "result": "分值可沿因子追问并重建，无依据保持缺失语义，边界附近的分档保留连续性。"
+      },
+      "implementation_anchors": [
+        "lib/leads/score-formula.ts：calculaScore 的 factors / checkpoint 锚点",
+        "lib/leads/score-writer.ts：失去依据清除旧分值",
+        "lib/kanban/score-band.ts：resolveBand 逐级迟滞"
+      ],
+      "text": "**客户评分与可解释判断**：将客户分值、解释和引用绑定到同一组确定性贡献因子；信号或可引用依据不足时清除旧分值，保留缺失语义。冷暖分档按相邻边界逐级应用迟滞，吸收临界值波动，使销售能够追问每项评分依据，客户状态也不会因一次微小重算反复跳变。",
+      "metric_ids": [],
+      "agent_layer": "product",
+      "evidence_ids": [
+        "E112",
+        "E113",
+        "E114",
+        "E115"
+      ],
+      "limitations": "公式与阈值是产品约定，未做预测校准，不能称成交概率准确率提升；本轮没有运行计算、数据库约束或 UI。checkpoint 不代表所有资格字段具有同类来源。",
+      "source_anchors": [
+        {
+          "evidence_id": "E112",
+          "path": "lib/leads/score-formula.ts",
+          "symbol": "calculaScore",
+          "sha256": "17f7e3d1eef9c4c0d9c4ef28bd9e65f47c4d0648749a78613e0a778eac83c4f6",
+          "claim_line_ranges": [
+            [
+              4,
+              14
+            ],
+            [
+              136,
+              170
+            ],
+            [
+              228,
+              279
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E113",
+          "path": "lib/leads/score-writer.ts",
+          "symbol": "recalculaScoreDoLead",
+          "sha256": "099ed39933bd11505cb734cc216397b3087d3dcdc0bc27f2df2395503675c732",
+          "claim_line_ranges": [
+            [
+              26,
+              63
+            ],
+            [
+              90,
+              125
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E114",
+          "path": "lib/kanban/score-band.ts",
+          "symbol": "resolveBand",
+          "sha256": "cccaf20a5d3376a8f51a845e2479dbf2fa38dd120d274428212d7acdf0e50eee",
+          "claim_line_ranges": [
+            [
+              23,
+              59
+            ],
+            [
+              86,
+              119
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E115",
+          "path": "supabase/migrations/20260725070000_0077_evidencia_do_score_uma_fonte_so.sql",
+          "symbol": "crm_lead_scores_needs_reason",
+          "sha256": "b7bcc651c7441b0d6e3b7c96ecd16f60ad5f2ab4eef90186c6c080b54e148a69",
+          "claim_line_ranges": [
+            [
+              1,
+              28
+            ],
+            [
+              46,
+              64
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_ids": [
+        "OP01"
+      ],
+      "claim_ids": [
+        "T-OP01"
+      ],
+      "ownership_claim_ids": [],
+      "summary_title": "Docker 与服务生命周期分离",
+      "narrative_role": "让部署产物与运行检查对应各自职责，避免入口和后台执行混在同一生命周期。",
+      "dominant_signal": "artifact",
+      "star_semantics": {
+        "situation": "Web 页面、Agent 长任务和定时调度需要不同进程生命周期。",
+        "task": "让部署产物与运行检查对应各自职责，避免入口和后台执行混在同一生命周期。",
+        "action": "为 Web 入口、Agent 长任务和定时调度划分 Docker 产物与 Compose 服务：应用多阶段打包 Next standalone，由非 root runner 运行；Worker 使用独立镜像，服务分别设置重启、资源和探针。入口与后台任务具备各自的启动和检查依据，进程存活与业务健康分别判断。",
+        "result": "形成可分别启动和检查的部署产物与服务边界"
+      },
+      "implementation_anchors": [
+        "Dockerfile：Next standalone 多阶段构建 / nextjs runner",
+        "Dockerfile.worker：独立 TSX Worker",
+        "docker-compose.prod.yml：app / worker / scheduler 与探针"
+      ],
+      "text": "**Docker 与服务生命周期分离**：为 Web 入口、Agent 长任务和定时调度划分 Docker 产物与 Compose 服务：应用多阶段打包 Next standalone，由非 root runner 运行；Worker 使用独立镜像，服务分别设置重启、资源和探针。入口与后台任务具备各自的启动和检查依据，进程存活与业务健康分别判断。",
+      "metric_ids": [],
+      "agent_layer": "delivery",
+      "evidence_ids": [
+        "E62",
+        "E63",
+        "E64"
+      ],
+      "limitations": "Worker 镜像不是多阶段且未设非 root USER；应用 TCP 探针不是业务健康；未构建或上线验收",
+      "source_anchors": [
+        {
+          "evidence_id": "E62",
+          "path": "Dockerfile",
+          "symbol": "FROM",
+          "sha256": "698a12a6c47ef33b2ae0317180568cba2eed5bdd4d2cb1a605f4d0a5250ba8ae",
+          "claim_line_ranges": [
+            [
+              1,
+              117
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E63",
+          "path": "Dockerfile.worker",
+          "symbol": "FROM",
+          "sha256": "87fbbfcc965c274f7859867b2784d199c7f4f50779f7061a5d0ca448946dfc1a",
+          "claim_line_ranges": [
+            [
+              1,
+              27
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E64",
+          "path": "docker-compose.prod.yml",
+          "symbol": "services:",
+          "sha256": "e27f11ab4037a57269450c2f043f06506107cf77be0cce3c70f78157ca2cc2da",
+          "claim_line_ranges": [
+            [
+              1,
+              429
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_ids": [
+        "OP02",
+        "OP03"
+      ],
+      "claim_ids": [
+        "T-OP02",
+        "T-OP03"
+      ],
+      "ownership_claim_ids": [],
+      "summary_title": "版本更新与受控发布",
+      "narrative_role": "给操作者明确更新前提和故障反馈，区分 PR 检查、镜像发布与上线。",
+      "dominant_signal": "workflow",
+      "star_semantics": {
+        "situation": "CRM schema 和应用版本协同变化，代码检查成功不等于部署可用。",
+        "task": "给操作者明确更新前提和故障反馈，区分 PR 检查、镜像发布与上线。",
+        "action": "将版本检查、默认备份、先 schema 后应用和总体健康反馈组织为更新流程，并配置类型、测试、数据库及脚本检查。PR 镜像构建与发布分开，发布由人工触发，镜像带版本或提交标识；更新与发布各有可检查步骤和失败信息，为操作者决定交付提供依据。",
+        "result": "形成可检查的版本更新与故障反馈路径，使上线动作有明确前置条件；为交付检查、人工发布与升级提示提供可检查的定义和版本依据；未证明链路已运行。"
+      },
+      "implementation_anchors": [
+        "hostgator-setup-kit/update.sh：默认备份 / schema-first / wait_app_healthy",
+        ".github/workflows/ci.yml：PR/main 检查与聚合门禁",
+        ".github/workflows/publish-image.yml：PR 构建不推送 / workflow_dispatch"
+      ],
+      "text": "**版本更新与受控发布**：将版本检查、默认备份、先 schema 后应用和总体健康反馈组织为更新流程，并配置类型、测试、数据库及脚本检查。PR 镜像构建与发布分开，发布由人工触发，镜像带版本或提交标识；更新与发布各有可检查步骤和失败信息，为操作者决定交付提供依据。",
+      "metric_ids": [],
+      "agent_layer": "delivery",
+      "evidence_ids": [
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E65",
+        "E66",
+        "E105",
+        "E106",
+        "E107"
+      ],
+      "limitations": "交互继续或 --skip-backup 可跳过默认保护；不是原子部署、零停机或自动回滚；本次未执行上线/备份恢复\n流水线定义为静态证据；本次未运行；不是每次提交自动生产部署；镜像启动不等于真实业务健康\n本轮未执行 CI、构建、推送、版本切割或上线；PR 不推送镜像。release.yml 的 push-only 打标签及后续核验在现有触发器下不可达，不能声称合并自动打标签、自动推镜像或自动生产部署。tag 来源检查应限定到实际条件路径。",
+      "source_anchors": [
+        {
+          "evidence_id": "E67",
+          "path": "hostgator-setup-kit/update.sh",
+          "symbol": "wait_app_healthy",
+          "sha256": "4f5e93cab1a1c84031dd8b1f4e1021312a1aa9b1a3218b17d6a12aac986a6df2",
+          "claim_line_ranges": [
+            [
+              1,
+              657
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E68",
+          "path": "hostgator-setup-kit/_common.sh",
+          "symbol": "wait_app_healthy",
+          "sha256": "c2eaa2bccc5d0af417bda13a6bbfe1ce6d0b5db05e85256b54f8c409a0a32e67",
+          "claim_line_ranges": [
+            [
+              1,
+              1503
+            ],
+            [
+              331,
+              382
+            ],
+            [
+              384,
+              406
+            ],
+            [
+              425,
+              437
+            ],
+            [
+              440,
+              497
+            ],
+            [
+              536,
+              571
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E69",
+          "path": "hostgator-setup-kit/backup.sh",
+          "symbol": "backup",
+          "sha256": "1d3cd85ab9e753f54ac8bfd866290483bc3c46abde2143c9701e2cbf2d24bbeb",
+          "claim_line_ranges": [
+            [
+              1,
+              36
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E70",
+          "path": "hostgator-setup-kit/restore.sh",
+          "symbol": "restore",
+          "sha256": "968fa8bf589ae9c5d932211106ab29bfe90a5d1bfdcfb310850166cafb4ab1dc",
+          "claim_line_ranges": [
+            [
+              1,
+              35
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E71",
+          "path": "hostgator-setup-kit/healthcheck.sh",
+          "symbol": "health",
+          "sha256": "a52b80d84f896d454fe6e45791a867120f083f5ba9ccec6932a6fecff967a102",
+          "claim_line_ranges": [
+            [
+              1,
+              128
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E65",
+          "path": ".github/workflows/ci.yml",
+          "symbol": "  verify-parte:",
+          "sha256": "4717ac3b8ee6b64381846a0f09bf7fbe806808a11008279765af3ec19524e5c2",
+          "claim_line_ranges": [
+            [
+              1,
+              572
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E66",
+          "path": ".github/workflows/publish-image.yml",
+          "symbol": "workflow_dispatch",
+          "sha256": "7e5b60c8cf697c12e29d25863b53ae5191795e0fcfda406a8c7952c08348a086",
+          "claim_line_ranges": [
+            [
+              1,
+              849
+            ],
+            [
+              21,
+              26
+            ],
+            [
+              82,
+              105
+            ],
+            [
+              142,
+              153
+            ],
+            [
+              155,
+              213
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E105",
+          "path": ".github/workflows/release.yml",
+          "symbol": "abrir-pr-de-release",
+          "sha256": "24c0e0c6759c5230f649be88684a54d6866d7d5ab32c3845fa4a8bf54a33d706",
+          "claim_line_ranges": [
+            [
+              1,
+              32
+            ],
+            [
+              87,
+              88
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E106",
+          "path": "lib/release/fragmento.ts",
+          "symbol": "calcularBump",
+          "sha256": "9c98027066a3ff7e6117c237e0d7b1cada0c6c3498ab8e1decbfca5a1d0f2f70",
+          "claim_line_ranges": [
+            [
+              22,
+              48
+            ],
+            [
+              186,
+              207
+            ]
+          ]
+        },
+        {
+          "evidence_id": "E107",
+          "path": "scripts/cortar-release.ts",
+          "symbol": "main",
+          "sha256": "5945632fff2cb382897744a99dca2b151ff50fb48d97f51ff3f07d114636fc8b",
+          "claim_line_ranges": [
+            [
+              95,
+              149
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "single_bullets": "每条场景、问题、工程动作和结果已核对；品牌均包含职责和 CRM 机制。",
+    "whole_project": "读取事实→受控分析→评估→工作台/客户判断→交付；三层与 delivery 覆盖完整。",
+    "release_blocker": "正式个人稿须确认入选模块的设计/实现/修改范围；实际上线和指标未确认。"
+  },
+  "selection_lens": "data_harness_evo_product_delivery",
+  "architecture_axes": [
+    "CRM 数据授权与来源版本",
+    "Pi / Harness / Worker 职责",
+    "SQL 事实权威与可降级读取",
+    "外置遥测与分层结果核验",
+    "销售交互与可解释评分",
+    "容器生命周期与受控发布"
+  ],
+  "selection_rationale": "选择独立问题而非品牌清单。WeKnora 证明公司知识撤回语义，Mem0 证明客户事实权威，Langfuse 证明观测边界；FS08 以新的来源化计算补充销售判断，FS06 提供 AI 任务交互；未为功能覆盖加入全部扩展/日程/风险/安装预检。",
+  "writing_contract": "star-v1",
+  "scope_kind": "whole_project",
+  "declared_scope": "跨境客户分析的 CRM 数据工具、外置知识/确认事实、受控 Agent、观测评测、工作台/客户评分及 Docker/更新/CI 定义；个人贡献待确认。",
+  "created_at": "2026-10-07",
+  "source_commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+  "codewiki_material_date": "2026-10-05",
+  "metrics_status": "没有使用量化收益或历史 Judge 分数",
+  "application_verification": "not_run"
+}

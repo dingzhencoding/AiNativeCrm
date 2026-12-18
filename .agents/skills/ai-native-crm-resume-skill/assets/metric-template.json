@@ -1,0 +1,13 @@
+{
+  "id": "METRIC-001",
+  "kind": "measured_metric",
+  "value": null,
+  "unit": null,
+  "method": null,
+  "environment": null,
+  "measured_at": null,
+  "baseline": null,
+  "raw_source": null,
+  "scope": null,
+  "note": "空值不可入正式简历；没有前后对照不写百分比提升，Judge 分数不是准确率。"
+}

@@ -1,0 +1,24 @@
+{
+  "profile": {
+    "name": "姓名",
+    "target_role": "AI Agent 应用工程师",
+    "contacts": ["城市", "电话", "邮箱", "GitHub / 作品集"]
+  },
+  "education": [
+    {
+      "school": "学校",
+      "degree_major": "学历 · 专业",
+      "dates": "YYYY.MM - YYYY.MM",
+      "bullets": ["只保留已确认且与岗位相关的信息。"]
+    }
+  ],
+  "experience": [],
+  "project_settings": {
+    "project-id": {
+      "role": "个人真实角色",
+      "dates": "YYYY.MM - YYYY.MM",
+      "url": ""
+    }
+  },
+  "skills": ["语言与工程工具", "Agent / LLM 工程能力"]
+}

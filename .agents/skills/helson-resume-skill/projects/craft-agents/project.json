@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "project_id": "craft-agents",
+  "display_name": "Craft Agents",
+  "aliases": ["CraftAgents", "craft agents", "Craft", "跨端多后端 Agent Harness"],
+  "source": {
+    "archive": "references/craft-agents-oss-main.zip",
+    "root_directory": "craft-agents-oss-main/",
+    "sha256": "ba48c941238e5fcf6ef6412c7fd53b30c863220ea81395e368013c38eb054871",
+    "snapshot_date": "2026-08-06",
+    "source_commit": "8981384b"
+  },
+  "entrypoints": [
+    "packages/shared/src/agent/base-agent.ts",
+    "packages/shared/src/agent/backend/factory.ts",
+    "packages/shared/src/agent/core/pre-tool-use.ts",
+    "packages/shared/src/sources/server-builder.ts",
+    "packages/pi-agent-server/src/index.ts",
+    "packages/server-core/src/handlers/rpc/sessions.ts"
+  ],
+  "references": {
+    "profile": "project-profile.md",
+    "technical_boundaries": "technical-boundaries.md",
+    "resume_points": "references/resume-points.md",
+    "candidate_menu_guidance": "references/candidate-menu-guidance.md",
+    "interview_qa": "references/interview-qa.md",
+    "code_index": "references/codewiki-index.md",
+    "combo_plans": "references/combo-plans.md",
+    "scenario_architecture": "references/scenario-architecture.md",
+    "evidence_navigation": "references/evidence-navigation.md",
+    "source_driven_qa": "references/source-driven-qa.md",
+    "source_manifest": "assets/source-manifest.json",
+    "model_template": "assets/agent-project-model-template.json"
+  },
+  "support_point_namespaces": {
+    "R": 27,
+    "H": 8,
+    "RT": 5,
+    "S": 5
+  },
+  "agent_layers": ["External Knowledge", "Harness", "Runtime", "Memory", "Eval", "Workflow"],
+  "scenario_overrides": {},
+  "validators": []
+}

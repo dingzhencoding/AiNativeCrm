@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "role": null,
+  "candidate_ids": [],
+  "mode": "one_question_at_a_time",
+  "rounds": [],
+  "review": {
+    "mechanism": null,
+    "evidence": null,
+    "boundary": null,
+    "causal_expression": null,
+    "ownership": null
+  },
+  "gaps": [],
+  "next_questions": [],
+  "note": "rounds 每轮记录 question、user_answer、evidence_ids、feedback；模拟回答不能变成用户贡献确认。",
+  "architecture_lens": {
+    "decision": null,
+    "tradeoff": null,
+    "invariant": null,
+    "failure_semantics": null,
+    "evidence_depth": null
+  }
+}

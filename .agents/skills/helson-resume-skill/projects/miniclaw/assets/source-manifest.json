@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "project": "miniclaw",
+  "source_kind": "skill_reference_archive",
+  "archive": {
+    "workspace_relative_path": "references/miniclaw-main.zip",
+    "skill_relative_path": "references/miniclaw-main.zip",
+    "root_directory": "miniclaw-main/",
+    "sha256": "d7f4024669d15385997e43b614234b2239dd16a679d9ec704053e7d19ac829ff",
+    "file_count": 931,
+    "snapshot_date": "2026-08-18",
+    "source_commit": "3ff1c8d6a0707f4a9f0957ff411758e5e141583a"
+  },
+  "indexes": {
+    "codewiki": "references/codewiki-index.md",
+    "wiki_root": "references/wiki/",
+    "navigation": "references/evidence-navigation.md"
+  },
+  "entrypoints": [
+    "src/index.ts",
+    "container/agent-runner/src/pi-index.ts",
+    "container/agent-runner/src/runtime/pi/pi-runner.ts",
+    "src/channel-turn-runtime.ts",
+    "src/channel-outbox-delivery.ts",
+    "src/memory-service.ts"
+  ],
+  "resolution_policy": [
+    "先校验 archive sha256；哈希不匹配时不得把旧索引当作当前源码证据。",
+    "先读 codewiki-index，再按问题读取单个 wiki 页，最后用源码包核验关键实现。",
+    "源码路径必须写成 Project-relative path，并尽量补充符号名或测试文件。",
+    "场景只增加问题、Failure Mode 和 Domain Artifact，不复制或改写基座源码事实。"
+  ]
+}

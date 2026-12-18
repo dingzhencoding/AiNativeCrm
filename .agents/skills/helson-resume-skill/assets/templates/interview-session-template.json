@@ -1,0 +1,83 @@
+{
+  "schema_version": 2,
+  "session": {
+    "session_id": "session-local-id",
+    "role": "AI Agent 应用工程师",
+    "round": "技术面",
+    "duration_minutes": 30,
+    "feedback_policy": "deferred",
+    "hint_policy": "on_request",
+    "max_followups_per_claim": 5,
+    "active_claim_id": null,
+    "updated_at": "2026-09-19"
+  },
+  "claims": [
+    {
+      "claim_id": "claim-project-001",
+      "project_id": "project-id",
+      "bullet_id": "bullet-project-001",
+      "agent_layer": "Harness",
+      "scenario_route": "base",
+      "claim_text": "待验证的项目主张",
+      "artifact_status": "Implemented",
+      "status": "not_covered",
+      "mastery_state": "unverified",
+      "risk_score": 50,
+      "source_anchors": [],
+      "evidence_level": "documentation_only",
+      "ownership_scope": "unknown",
+      "required_evidence": [
+        {
+          "key": "architecture",
+          "description": "输入、边界、状态变化与输出",
+          "satisfied": false,
+          "evidence": []
+        },
+        {
+          "key": "implementation",
+          "description": "文件、符号、关键分支与测试",
+          "satisfied": false,
+          "evidence": []
+        },
+        {
+          "key": "tradeoff",
+          "description": "被放弃的方案及代价",
+          "satisfied": false,
+          "evidence": []
+        },
+        {
+          "key": "failure",
+          "description": "失败路径、可观测信号与恢复边界",
+          "satisfied": false,
+          "evidence": []
+        },
+        {
+          "key": "ownership",
+          "description": "个人动作、团队动作与上游事实分界",
+          "satisfied": false,
+          "evidence": []
+        }
+      ],
+      "evidence_found": [],
+      "missing": ["尚未开始提问"],
+      "contradictions": [],
+      "implementation_proof": {
+        "domain_schema": [],
+        "fixture": [],
+        "connector_or_tool": [],
+        "workflow": [],
+        "trace": [],
+        "eval_dataset": [],
+        "reviewer_or_approval": [],
+        "tests": []
+      },
+      "followup_depth": 0,
+      "no_new_evidence_turns": 0,
+      "last_question_id": "claim-project-001-seed",
+      "asked_question_ids": [],
+      "attack_history": [],
+      "branch_closed": false,
+      "closure_reason": null
+    }
+  ]
+}

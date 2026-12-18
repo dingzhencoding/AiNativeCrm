@@ -1,0 +1,3554 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "repository": "helsome/AiNativeCrm",
+    "visibility": "private",
+    "branch": "main",
+    "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+    "verified_at": "2026-10-04T15:42:19Z",
+    "method": "Authenticated GitHub main metadata + immutable source snapshot static inspection",
+    "application_tests_run_for_this_package": false
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "kind": "source",
+      "path": "hooks/kanban/useMoveCard.ts",
+      "symbol": "export function useMoveCard",
+      "line_start": 1,
+      "line_end": 75,
+      "entry_symbol_line": 17,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "87cc95f998e2f0304bddff2af9a18ab368af9049cfcda05d4ab5eb7f8d3d273f",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/hooks/kanban/useMoveCard.ts#L17",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          19,
+          74
+        ]
+      ]
+    },
+    {
+      "id": "E02",
+      "kind": "source",
+      "path": "app/api/v1/leads/[id]/move/route.ts",
+      "symbol": "export async function POST",
+      "line_start": 1,
+      "line_end": 241,
+      "entry_symbol_line": 31,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "2a370a305fe210e7b166878b2cb90bd55a9e035dd8b572865d53086a584ace2b",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/app/api/v1/leads/[id]/move/route.ts#L31",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          113,
+          153
+        ],
+        [
+          194,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "E03",
+      "kind": "source",
+      "path": "hooks/inbox/useMessagesRealtime.ts",
+      "symbol": "export function useMessagesRealtime",
+      "line_start": 1,
+      "line_end": 98,
+      "entry_symbol_line": 15,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "04a9054030bf2e0ffa7837fd6153f9bf5d03fb5c18e5b49a4228c4356806efd7",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/hooks/inbox/useMessagesRealtime.ts#L15",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          54,
+          95
+        ]
+      ]
+    },
+    {
+      "id": "E04",
+      "kind": "source",
+      "path": "hooks/inbox/useSendMessage.ts",
+      "symbol": "export function useSendMessage",
+      "line_start": 1,
+      "line_end": 104,
+      "entry_symbol_line": 33,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "6a64581075dd32e822dfa64a40d19f68d2b17d7e922606ad2b0995f32c08f980",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/hooks/inbox/useSendMessage.ts#L33",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E05",
+      "kind": "source",
+      "path": "components/contacts/NewContactDialog.tsx",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 148,
+      "entry_symbol_line": 49,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "4e4365d310023ea4a031e445b4df858a71a38fe66af9a855aa6e043909767ec8",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/components/contacts/NewContactDialog.tsx#L49",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E06",
+      "kind": "source",
+      "path": "app/api/v1/contacts/route.ts",
+      "symbol": "POST",
+      "line_start": 1,
+      "line_end": 208,
+      "entry_symbol_line": 4,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "a6eab1ac3f41bf00828750bef67b90133b1f7186dae241e5cb2a12451c253f01",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/app/api/v1/contacts/route.ts#L4",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E07",
+      "kind": "source",
+      "path": "app/app/ai/followups/[id]/_components/FlowBuilder.tsx",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 33,
+      "entry_symbol_line": 27,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "bffc9bf76bdd0610a4f19cd4d3a703172a0ae3f9784f3ae45ea07e1a63abfb44",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/app/app/ai/followups/[id]/_components/FlowBuilder.tsx#L27",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E08",
+      "kind": "source",
+      "path": "lib/followup/enroll.ts",
+      "symbol": "enrollFollowupFlow",
+      "line_start": 1,
+      "line_end": 169,
+      "entry_symbol_line": 41,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "43fb732f34cb4047f02767c67fa64b7019b8a28bc820fa8e2c4c877707518fe5",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/followup/enroll.ts#L41",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E09",
+      "kind": "source",
+      "path": "app/app/ai/credentials/_components/AddCredentialDialog.tsx",
+      "symbol": "setQueryData",
+      "line_start": 1,
+      "line_end": 231,
+      "entry_symbol_line": 101,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "637012e7417241d97bb2cbade49a75a2028cfc42fb59302fa9cc21d793d64a47",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/app/app/ai/credentials/_components/AddCredentialDialog.tsx#L101",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E10",
+      "kind": "source",
+      "path": "lib/auth/require-role.ts",
+      "symbol": "export async function requireRole",
+      "line_start": 1,
+      "line_end": 156,
+      "entry_symbol_line": 52,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "0d2a935df8a099bf572e4181a89de841a7bdee5961dd4d2a4eb2e74757506aa6",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/auth/require-role.ts#L52",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E11",
+      "kind": "source",
+      "path": "lib/agent-engine/queue/queue.ts",
+      "symbol": "const CLAIM_SQL",
+      "line_start": 1,
+      "line_end": 480,
+      "entry_symbol_line": 130,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "a88697fd75ede82f00697e7bc8d01580548607087da425da10c5c340e46ec2f4",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agent-engine/queue/queue.ts#L130",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E12",
+      "kind": "source",
+      "path": "lib/agent-engine/queue/claim.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 13,
+      "entry_symbol_line": 3,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "3bcb95991f1bb09cd96e9365664c54f887fd0b6031aab572059131a4916b9992",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agent-engine/queue/claim.ts#L3",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E13",
+      "kind": "source",
+      "path": "lib/ai/agents/workbench-job-lease.ts",
+      "symbol": "assertWorkbenchJobLease",
+      "line_start": 1,
+      "line_end": 40,
+      "entry_symbol_line": 6,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "461a4eb38ec29ff1fa738a844971920a5206a44cbbda96c8f3d3204e60a9b57a",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/workbench-job-lease.ts#L6",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          6,
+          40
+        ]
+      ]
+    },
+    {
+      "id": "E14",
+      "kind": "source",
+      "path": "lib/channels/index.ts",
+      "symbol": "getAdapter",
+      "line_start": 1,
+      "line_end": 52,
+      "entry_symbol_line": 26,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "0eac36f9d38579c2515fe8726036144b3440a067930e42f56f8c3c5db6fa3565",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/channels/index.ts#L26",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E15",
+      "kind": "source",
+      "path": "app/api/v1/messages/_handler.ts",
+      "symbol": "queued",
+      "line_start": 1,
+      "line_end": 1058,
+      "entry_symbol_line": 58,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "5a58f93321e9b2e9edd68d184268bf4759dd77adae43b1ca6ab26391dfbc6912",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/app/api/v1/messages/_handler.ts#L58",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E16",
+      "kind": "source",
+      "path": "lib/agent-engine/agent/approved-reply.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 138,
+      "entry_symbol_line": 12,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "3e683809f86fa53e77a22199b084572eb549b825c0dc58049a82de401b23f53f",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agent-engine/agent/approved-reply.ts#L12",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E17",
+      "kind": "source",
+      "path": "lib/followup/intervencao.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 652,
+      "entry_symbol_line": 47,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "2a404d52fbfa43940818be3e59bd23683713cdb50a611f451e08e151d32171cb",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/followup/intervencao.ts#L47",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E18",
+      "kind": "source",
+      "path": "lib/followup/turn-bridge.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 470,
+      "entry_symbol_line": 34,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "e5217970b6340218ee13f36b8d58f06799108cd31ffcc5ebb3017f449c97f8be",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/followup/turn-bridge.ts#L34",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E19",
+      "kind": "source",
+      "path": "lib/agent-runtime/pi/runtime.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 605,
+      "entry_symbol_line": 268,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "e04a471c96088f9e97116323f90a1d8806871fdbf0b119cd29b73236c9c3cf1b",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agent-runtime/pi/runtime.ts#L268",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          290,
+          301
+        ],
+        [
+          290,
+          349
+        ],
+        [
+          363,
+          394
+        ],
+        [
+          427,
+          451
+        ],
+        [
+          534,
+          552
+        ],
+        [
+          577,
+          589
+        ]
+      ]
+    },
+    {
+      "id": "E20",
+      "kind": "source",
+      "path": "lib/agent-engine/edge/llm/run-model-call.ts",
+      "symbol": "runModelCall",
+      "line_start": 1,
+      "line_end": 1046,
+      "entry_symbol_line": 16,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "f089df721647dea3c62b90173ad8b9ae898a42ef8bf09972b1ed3b6081b8f91a",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agent-engine/edge/llm/run-model-call.ts#L16",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          552,
+          630
+        ],
+        [
+          717,
+          773
+        ],
+        [
+          775,
+          814
+        ],
+        [
+          817,
+          860
+        ]
+      ]
+    },
+    {
+      "id": "E21",
+      "kind": "source",
+      "path": "lib/agent-engine/edge/llm/credentials.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 415,
+      "entry_symbol_line": 34,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "a636f513c89375ef7e02e9ec0ec51bf7d809b72f8efac009042e7bddc8f20ea3",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agent-engine/edge/llm/credentials.ts#L34",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          288,
+          380
+        ]
+      ]
+    },
+    {
+      "id": "E22",
+      "kind": "source",
+      "path": "lib/ai/agents/workbench-start-job.ts",
+      "symbol": "runWorkbenchStartJob",
+      "line_start": 1,
+      "line_end": 988,
+      "entry_symbol_line": 47,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "0ca12cb9947939f35d203a4f55a93b37c1a038c8fe933766164287786230e791",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/workbench-start-job.ts#L47",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          190,
+          235
+        ],
+        [
+          239,
+          253
+        ],
+        [
+          377,
+          427
+        ],
+        [
+          430,
+          447
+        ],
+        [
+          451,
+          456
+        ],
+        [
+          490,
+          500
+        ],
+        [
+          855,
+          910
+        ],
+        [
+          929,
+          980
+        ]
+      ]
+    },
+    {
+      "id": "E23",
+      "kind": "source",
+      "path": "lib/ai/agents/run-resumed-workbench-turn.ts",
+      "symbol": "runResumedWorkbenchTurn",
+      "line_start": 1,
+      "line_end": 637,
+      "entry_symbol_line": 42,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "5dad304e8611a4c066b0cd951becf3557a5c373064285f6f1ad252a18a46d18d",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/run-resumed-workbench-turn.ts#L42",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E24",
+      "kind": "source",
+      "path": "lib/ai/agents/collaboration-runtime.ts",
+      "symbol": "detectCollaborationConflicts",
+      "line_start": 1,
+      "line_end": 399,
+      "entry_symbol_line": 57,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "ba5c932e14629c2dddc6f0a2f4944f19584d80571143989293fdf03aedb8a4b5",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/collaboration-runtime.ts#L57",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          57,
+          155
+        ],
+        [
+          322,
+          356
+        ]
+      ]
+    },
+    {
+      "id": "E25",
+      "kind": "source",
+      "path": "lib/ai/agents/workbench-collaboration.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 579,
+      "entry_symbol_line": 552,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "1b7fa943e6aa26adeb93830d388b57885efeba7d91854107e299002009a656c8",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/workbench-collaboration.ts#L552",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          162,
+          203
+        ],
+        [
+          442,
+          446
+        ],
+        [
+          511,
+          531
+        ]
+      ]
+    },
+    {
+      "id": "E26",
+      "kind": "source",
+      "path": "lib/agent-engine/agent/pi-turn-execution.ts",
+      "symbol": "executePiTurnModelCall",
+      "line_start": 1,
+      "line_end": 57,
+      "entry_symbol_line": 26,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "edbd97f3d4a62c203ba64c1fdccbefbb35cdcf86f4af8b6344ff6b10bc8b61ea",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agent-engine/agent/pi-turn-execution.ts#L26",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          26,
+          56
+        ]
+      ]
+    },
+    {
+      "id": "E27",
+      "kind": "source",
+      "path": "lib/ai/agents/tool-effects.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 36,
+      "entry_symbol_line": 5,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "95db29b1e3a91b8ee075b5f76cb254fc3c75588ae83ad522fece746ddee2137e",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/tool-effects.ts#L5",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E28",
+      "kind": "source",
+      "path": "lib/agent-engine/agent/org-memory.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 233,
+      "entry_symbol_line": 13,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "6fa4d9f5065f6cf8250754f5fd024f5e0eac4da9f3a521c9c04afdaca6c6c008",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agent-engine/agent/org-memory.ts#L13",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E29",
+      "kind": "source",
+      "path": "lib/agent-engine/agent/customer-memory.ts",
+      "symbol": "loadCustomerMemoryForConversation",
+      "line_start": 1,
+      "line_end": 167,
+      "entry_symbol_line": 75,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "fa0f877465e7b5036b7f2d128e07d619e8061b2531c366e61527ea5bd0ba2606",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agent-engine/agent/customer-memory.ts#L75",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E30",
+      "kind": "source",
+      "path": "lib/ai/integrations/mem0.ts",
+      "symbol": "readConfirmedCustomerMemory",
+      "line_start": 1,
+      "line_end": 458,
+      "entry_symbol_line": 312,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "4a44637cf01f9babe92482af0399ed2054010d67ec2933910c9863e913e2e9aa",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/integrations/mem0.ts#L312",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          60,
+          128
+        ],
+        [
+          148,
+          187
+        ],
+        [
+          165,
+          308
+        ],
+        [
+          264,
+          308
+        ],
+        [
+          312,
+          394
+        ],
+        [
+          397,
+          418
+        ],
+        [
+          421,
+          458
+        ]
+      ]
+    },
+    {
+      "id": "E31",
+      "kind": "source",
+      "path": "lib/ai/knowledge/busca.ts",
+      "symbol": "buscarConhecimento",
+      "line_start": 1,
+      "line_end": 190,
+      "entry_symbol_line": 66,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "3f46e085539c5e96b15d4d50b340c38c553f8c72facc77e8a7ce4e42685d2cd2",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/knowledge/busca.ts#L66",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          67,
+          94
+        ],
+        [
+          87,
+          133
+        ]
+      ]
+    },
+    {
+      "id": "E32",
+      "kind": "source",
+      "path": "lib/ai/knowledge/evidence.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 100,
+      "entry_symbol_line": 12,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "7b4d05b87af032ae4deb9bd5b1053871f67254c9552bfbce025709318611eab7",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/knowledge/evidence.ts#L12",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E33",
+      "kind": "source",
+      "path": "lib/ai/integrations/weknora.ts",
+      "symbol": "searchCompanyWiki",
+      "line_start": 1,
+      "line_end": 305,
+      "entry_symbol_line": 123,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "ebe9d08fa837a21db6fddb96d1491938abab2fee5d824772dd2f5f7eaa1851ce",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/integrations/weknora.ts#L123",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          123,
+          244
+        ],
+        [
+          247,
+          305
+        ]
+      ]
+    },
+    {
+      "id": "E34",
+      "kind": "source",
+      "path": "lib/ai/integrations/langfuse.ts",
+      "symbol": "projectLangfuseRun",
+      "line_start": 1,
+      "line_end": 447,
+      "entry_symbol_line": 258,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "7eab1f7ca91f494e6883bb27679feaff87474ac839fbc77688cac550a550d752",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/integrations/langfuse.ts#L258",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          140,
+          160
+        ],
+        [
+          140,
+          254
+        ],
+        [
+          300,
+          345
+        ],
+        [
+          301,
+          345
+        ],
+        [
+          301,
+          405
+        ],
+        [
+          408,
+          447
+        ]
+      ]
+    },
+    {
+      "id": "E35",
+      "kind": "source",
+      "path": "lib/ai/evals/evaluate-run.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 512,
+      "entry_symbol_line": 439,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "10366b334a9d979c442d721935ab9382ce5ba5977f23f185cd00d1578c5da327",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/evals/evaluate-run.ts#L439",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          94,
+          121
+        ]
+      ]
+    },
+    {
+      "id": "E36",
+      "kind": "source",
+      "path": "lib/ai/evals/semantic-judge.ts",
+      "symbol": "WORKBENCH_SEMANTIC_RUBRIC_REVISION",
+      "line_start": 1,
+      "line_end": 228,
+      "entry_symbol_line": 24,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "dd9c28148161df9d51efb1b95391b006b19754d120afed90f7052d1ffdaebc23",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/evals/semantic-judge.ts#L24",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E37",
+      "kind": "source",
+      "path": "lib/ai/internal-collaboration/feishu-binding.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 218,
+      "entry_symbol_line": 5,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "ed2eff34866c7b83932d4e259e29ad09b434ecf2a0a6048b5ec9132c9a2405f7",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/internal-collaboration/feishu-binding.ts#L5",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E38",
+      "kind": "source",
+      "path": "lib/ai/internal-collaboration/feishu-webhook.ts",
+      "symbol": "parseFeishuWebhook",
+      "line_start": 1,
+      "line_end": 153,
+      "entry_symbol_line": 59,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "ffa781e0b2746a8db0aefb67d7a24186b3d5b47381e406478a66f7e41d520103",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/internal-collaboration/feishu-webhook.ts#L59",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E39",
+      "kind": "source",
+      "path": "lib/ai/internal-collaboration/feishu-mission.ts",
+      "symbol": "persistFeishuMissionEvent",
+      "line_start": 1,
+      "line_end": 142,
+      "entry_symbol_line": 41,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "dc853f9096084ad7097b73936086ffaf3166c42a185778786699e581b38b4018",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/internal-collaboration/feishu-mission.ts#L41",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          53,
+          100
+        ]
+      ]
+    },
+    {
+      "id": "E40",
+      "kind": "source",
+      "path": "lib/ai/internal-collaboration/feishu-question.ts",
+      "symbol": "askFeishuColleague",
+      "line_start": 1,
+      "line_end": 318,
+      "entry_symbol_line": 82,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "76a0436eae89f50da0bf64a1953fa7f9964b0e2b7c0263193ebdb707fe221454",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/internal-collaboration/feishu-question.ts#L82",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E41",
+      "kind": "source",
+      "path": "lib/ai/internal-collaboration/feishu-question-job.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 260,
+      "entry_symbol_line": 107,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "5a29715b0d51d7345f8669b1b4f4e04103169eb6d5d51d82d8bc9dfe72663eff",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/internal-collaboration/feishu-question-job.ts#L107",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E42",
+      "kind": "source",
+      "path": "lib/ai/internal-collaboration/feishu-inbox-job.ts",
+      "symbol": "runFeishuInboxJob",
+      "line_start": 1,
+      "line_end": 221,
+      "entry_symbol_line": 75,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "9c2641d12c5853f454818a44355d28d78ce06a24a8f7840ed17db694a8b4b91b",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/internal-collaboration/feishu-inbox-job.ts#L75",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E43",
+      "kind": "source",
+      "path": "lib/ai/agents/mission-internal-response.ts",
+      "symbol": "submitMissionInternalResponse",
+      "line_start": 1,
+      "line_end": 493,
+      "entry_symbol_line": 60,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "2beacebed9f3fefb1d46fc6046136528b67768ef12a264585f0c0df21cc5e027",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/mission-internal-response.ts#L60",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          100,
+          134
+        ],
+        [
+          250,
+          330
+        ],
+        [
+          350,
+          477
+        ]
+      ]
+    },
+    {
+      "id": "E44",
+      "kind": "source",
+      "path": "lib/ai/evals/mission-explicit-offer-service.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 156,
+      "entry_symbol_line": 7,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "ec6d3cf0c4ef5b8648b9c9727568baf8637c8a7abfb21ca60c740abcae1c8467",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/evals/mission-explicit-offer-service.ts#L7",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E45",
+      "kind": "source",
+      "path": "lib/channels/signed-receipt.ts",
+      "symbol": "SIGNED_MESSAGE_RECEIPT_SQL",
+      "line_start": 1,
+      "line_end": 9,
+      "entry_symbol_line": 7,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "6548f7bcac538db3d6ced56e34374cb90a54bce2ce175440db58ddb71dd55d0a",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/channels/signed-receipt.ts#L7",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E46",
+      "kind": "source",
+      "path": "package.json",
+      "symbol": "\"dependencies\"",
+      "line_start": 1,
+      "line_end": 156,
+      "entry_symbol_line": 45,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "daae0f974e4953c11eb59d8a6decbe7958de4da128afc6fb036a19a2ccc5042e",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/package.json#L45",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E47",
+      "kind": "source",
+      "path": "scripts/db-migrate.sh",
+      "symbol": "baseline",
+      "line_start": 1,
+      "line_end": 43,
+      "entry_symbol_line": 2,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "4090c5fc5ae5ad85365a8dbf69e7f7587fdc1d215c810ed7903682ba711508bd",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/scripts/db-migrate.sh#L2",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E48",
+      "kind": "source",
+      "path": "lib/redis-config.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 87,
+      "entry_symbol_line": 38,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "8b0eac64ecfed109f6b46fd2ed2cf393a7df42e0f0d5500b0acc886fc36e71fb",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/redis-config.ts#L38",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E49",
+      "kind": "source",
+      "path": "lib/auth/rate-limit.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 171,
+      "entry_symbol_line": 27,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "329ff7c2b9f45c28c6337e662083a5fc192fb60405f975798ccb946e764914b3",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/auth/rate-limit.ts#L27",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E50",
+      "kind": "historical_report",
+      "path": "docs/testing/system-acceptance-fixes-2026-10-03.md",
+      "symbol": "## 结论",
+      "line_start": 1,
+      "line_end": 71,
+      "entry_symbol_line": 3,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "1606173fe3551dda4379352c4954e3e50ecc530384769a34cd0c7b84d75b848b",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/docs/testing/system-acceptance-fixes-2026-10-03.md#L3",
+      "scope": "历史验收文档；时间、环境和提交范围以原报告为准"
+    },
+    {
+      "id": "E51",
+      "kind": "source",
+      "path": "app/api/v1/ai/workbench/runs/route.ts",
+      "symbol": "POST",
+      "line_start": 1,
+      "line_end": 320,
+      "entry_symbol_line": 64,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "a2f54cfe3f12b1622d4dc81f9b2514b925a2d57a30201ed730b5a0f856dd9676",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/app/api/v1/ai/workbench/runs/route.ts#L64",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E52",
+      "kind": "source",
+      "path": "lib/ai/evals/memory-coverage.test.ts",
+      "symbol": "independent confirmed-memory coverage",
+      "line_start": 1,
+      "line_end": 35,
+      "entry_symbol_line": 16,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "48649c2b832206daab97cca734124946ffcda32821f2398232790f99c174eaac",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/evals/memory-coverage.test.ts#L16",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          16,
+          35
+        ]
+      ]
+    },
+    {
+      "id": "E53",
+      "kind": "source",
+      "path": "lib/ai/agents/workbench-usage.ts",
+      "symbol": "aggregateWorkbenchLlmUsage",
+      "line_start": 1,
+      "line_end": 41,
+      "entry_symbol_line": 17,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "8dba95cad2133deae0e4d071ec90762d74353697461f4bb543d3278c996bd477",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/workbench-usage.ts#L17",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E54",
+      "kind": "source",
+      "path": "lib/followup/publish.ts",
+      "symbol": "export",
+      "line_start": 1,
+      "line_end": 46,
+      "entry_symbol_line": 10,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "da4021d2c0a67ce402c54811852d16cda4c99c6a5a2ee1dbd58a25db61be351e",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/followup/publish.ts#L10",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E55",
+      "kind": "source",
+      "path": "lib/ai/integrations/config.ts",
+      "symbol": "integrationBindings",
+      "line_start": 1,
+      "line_end": 96,
+      "entry_symbol_line": 37,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "cbcf4b64447d408a926676ced6b81ba82904baf666a0546750b7dcad9cbb9066",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/integrations/config.ts#L37",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试",
+      "claim_line_ranges": [
+        [
+          7,
+          96
+        ]
+      ]
+    },
+    {
+      "id": "E56",
+      "kind": "source",
+      "path": "lib/agent-engine/edge/crm/mcp-tools.ts",
+      "symbol": "buildMcpTurnTools",
+      "line_start": 1,
+      "line_end": 173,
+      "entry_symbol_line": 78,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "0842801562dd8d0e7e27cebc43e1a20dce9b06d9148a9cd474e6b929c34493f1",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agent-engine/edge/crm/mcp-tools.ts#L78",
+      "scope": "静态代码检查；未在制作本 Skill 时执行应用测试"
+    },
+    {
+      "id": "E57",
+      "kind": "source",
+      "path": "workers/agent-worker/main.ts",
+      "symbol": "await completeJob(pool, job.id, workerId",
+      "line_start": 1,
+      "line_end": 769,
+      "entry_symbol_line": 495,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "e44014879b11e0ae02b4b5089a15b569b294a26f263afdde790db78eaba4d75c",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-04",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/workers/agent-worker/main.ts#L495",
+      "scope": "静态代码核对；Worker 将当前 claim acquired_at 传给队列结算；本包未执行应用测试",
+      "claim_line_ranges": [
+        [
+          469,
+          476
+        ]
+      ]
+    },
+    {
+      "id": "E58",
+      "kind": "source",
+      "path": "app/api/mcp/route.ts",
+      "symbol": "async function handle(",
+      "line_start": 1,
+      "line_end": 74,
+      "entry_symbol_line": 37,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "b88488d0e2a0db97d30607398a496fa9364132f42b344167a85b7d4f1fdb9353",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/app/api/mcp/route.ts#L37",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          74
+        ]
+      ]
+    },
+    {
+      "id": "E59",
+      "kind": "source",
+      "path": "lib/mcp/server.ts",
+      "symbol": "export function createMcpServer",
+      "line_start": 1,
+      "line_end": 122,
+      "entry_symbol_line": 35,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "471852d6b6bec346008c05c16ec7d750ccc458bccf8490f10e4e2138f3b68eb8",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/mcp/server.ts#L35",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          122
+        ]
+      ]
+    },
+    {
+      "id": "E60",
+      "kind": "source",
+      "path": "lib/mcp/auth.ts",
+      "symbol": "export async function validateBearerToken",
+      "line_start": 1,
+      "line_end": 213,
+      "entry_symbol_line": 165,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "b5231b26821a1a63837cdcaad1cb45f812d9741f5bed3ee07e27ad0c5b7c9f8d",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/mcp/auth.ts#L165",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          213
+        ]
+      ]
+    },
+    {
+      "id": "E61",
+      "kind": "source",
+      "path": "lib/ai/runtime/tools.ts",
+      "symbol": "pickToolsFromMcp",
+      "line_start": 1,
+      "line_end": 311,
+      "entry_symbol_line": 277,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "618b3543771bba946a32b7b25298607259ed6045a87bdab7758469e6a8ced0d2",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/runtime/tools.ts#L277",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          311
+        ]
+      ]
+    },
+    {
+      "id": "E62",
+      "kind": "source",
+      "path": "Dockerfile",
+      "symbol": "FROM",
+      "line_start": 1,
+      "line_end": 117,
+      "entry_symbol_line": 6,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "698a12a6c47ef33b2ae0317180568cba2eed5bdd4d2cb1a605f4d0a5250ba8ae",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/Dockerfile#L6",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          117
+        ]
+      ]
+    },
+    {
+      "id": "E63",
+      "kind": "source",
+      "path": "Dockerfile.worker",
+      "symbol": "FROM",
+      "line_start": 1,
+      "line_end": 27,
+      "entry_symbol_line": 4,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "87fbbfcc965c274f7859867b2784d199c7f4f50779f7061a5d0ca448946dfc1a",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/Dockerfile.worker#L4",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "E64",
+      "kind": "source",
+      "path": "docker-compose.prod.yml",
+      "symbol": "services:",
+      "line_start": 1,
+      "line_end": 429,
+      "entry_symbol_line": 13,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "e27f11ab4037a57269450c2f043f06506107cf77be0cce3c70f78157ca2cc2da",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/docker-compose.prod.yml#L13",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          429
+        ]
+      ]
+    },
+    {
+      "id": "E65",
+      "kind": "source",
+      "path": ".github/workflows/ci.yml",
+      "symbol": "  verify-parte:",
+      "line_start": 1,
+      "line_end": 572,
+      "entry_symbol_line": 79,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "4717ac3b8ee6b64381846a0f09bf7fbe806808a11008279765af3ec19524e5c2",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/.github/workflows/ci.yml#L79",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          572
+        ]
+      ]
+    },
+    {
+      "id": "E66",
+      "kind": "source",
+      "path": ".github/workflows/publish-image.yml",
+      "symbol": "workflow_dispatch",
+      "line_start": 1,
+      "line_end": 849,
+      "entry_symbol_line": 26,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "7e5b60c8cf697c12e29d25863b53ae5191795e0fcfda406a8c7952c08348a086",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/.github/workflows/publish-image.yml#L26",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          849
+        ],
+        [
+          21,
+          26
+        ],
+        [
+          82,
+          105
+        ],
+        [
+          142,
+          153
+        ],
+        [
+          155,
+          213
+        ]
+      ]
+    },
+    {
+      "id": "E67",
+      "kind": "source",
+      "path": "hostgator-setup-kit/update.sh",
+      "symbol": "wait_app_healthy",
+      "line_start": 1,
+      "line_end": 657,
+      "entry_symbol_line": 589,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "4f5e93cab1a1c84031dd8b1f4e1021312a1aa9b1a3218b17d6a12aac986a6df2",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/hostgator-setup-kit/update.sh#L589",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          657
+        ]
+      ]
+    },
+    {
+      "id": "E68",
+      "kind": "source",
+      "path": "hostgator-setup-kit/_common.sh",
+      "symbol": "wait_app_healthy",
+      "line_start": 1,
+      "line_end": 1503,
+      "entry_symbol_line": 551,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "c2eaa2bccc5d0af417bda13a6bbfe1ce6d0b5db05e85256b54f8c409a0a32e67",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/hostgator-setup-kit/_common.sh#L551",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          1503
+        ],
+        [
+          331,
+          382
+        ],
+        [
+          384,
+          406
+        ],
+        [
+          425,
+          437
+        ],
+        [
+          440,
+          497
+        ],
+        [
+          536,
+          571
+        ]
+      ]
+    },
+    {
+      "id": "E69",
+      "kind": "source",
+      "path": "hostgator-setup-kit/backup.sh",
+      "symbol": "backup",
+      "line_start": 1,
+      "line_end": 36,
+      "entry_symbol_line": 3,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "1d3cd85ab9e753f54ac8bfd866290483bc3c46abde2143c9701e2cbf2d24bbeb",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/hostgator-setup-kit/backup.sh#L3",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "E70",
+      "kind": "source",
+      "path": "hostgator-setup-kit/restore.sh",
+      "symbol": "restore",
+      "line_start": 1,
+      "line_end": 35,
+      "entry_symbol_line": 5,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "968fa8bf589ae9c5d932211106ab29bfe90a5d1bfdcfb310850166cafb4ab1dc",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/hostgator-setup-kit/restore.sh#L5",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          35
+        ]
+      ]
+    },
+    {
+      "id": "E71",
+      "kind": "source",
+      "path": "hostgator-setup-kit/healthcheck.sh",
+      "symbol": "health",
+      "line_start": 1,
+      "line_end": 128,
+      "entry_symbol_line": 9,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "a52b80d84f896d454fe6e45791a867120f083f5ba9ccec6932a6fecff967a102",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-05",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/hostgator-setup-kit/healthcheck.sh#L9",
+      "scope": "固定提交静态源码检查；未运行镜像、CI 或部署验收",
+      "claim_line_ranges": [
+        [
+          1,
+          128
+        ]
+      ]
+    },
+    {
+      "id": "E72",
+      "kind": "source",
+      "path": "lib/ai/embeddings/chave.ts",
+      "symbol": "export async function resolverChaveDeEmbedding",
+      "line_start": 1,
+      "line_end": 297,
+      "entry_symbol_line": 95,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "65531beb49c0b2587d45216de9c8613d9d8928a58f16be6dcd58233d6f53f97f",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/embeddings/chave.ts#L95",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          52,
+          68
+        ],
+        [
+          93,
+          169
+        ],
+        [
+          199,
+          278
+        ]
+      ]
+    },
+    {
+      "id": "E73",
+      "kind": "source",
+      "path": "lib/ai/embed.ts",
+      "symbol": "export async function embedText",
+      "line_start": 1,
+      "line_end": 111,
+      "entry_symbol_line": 59,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "52a646a55752d9fef060b60dbb9ebc862df9472fbec4e57a24b0bfbceaec7510",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/embed.ts#L59",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          45,
+          102
+        ]
+      ]
+    },
+    {
+      "id": "E74",
+      "kind": "source",
+      "path": "workers/rag-indexer.ts",
+      "symbol": "resolverChaveDeEmbedding(row.organization_id",
+      "line_start": 1,
+      "line_end": 649,
+      "entry_symbol_line": 574,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "6501aefde712a785016e9ab6cb7502d3effb42d5567b43d2b34ad91fe5d8f0f0",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/workers/rag-indexer.ts#L574",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          565,
+          614
+        ]
+      ]
+    },
+    {
+      "id": "E75",
+      "kind": "source",
+      "path": "lib/ai/credentials.ts",
+      "symbol": "export async function loadCredential",
+      "line_start": 1,
+      "line_end": 101,
+      "entry_symbol_line": 54,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "bf3846fe3902df227c4ffacd4818a202319659f2b3d2ad8728a1f05c3981679e",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/credentials.ts#L54",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          46,
+          101
+        ]
+      ]
+    },
+    {
+      "id": "E76",
+      "kind": "source",
+      "path": "lib/mcp/tools/evolucao.ts",
+      "symbol": "crmSearchKnowledge",
+      "line_start": 1,
+      "line_end": 273,
+      "entry_symbol_line": 47,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "a35a31e9b35822690d2bc393b4e4577932a51164e1183d779a21d7491082049a",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/mcp/tools/evolucao.ts#L47",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          69,
+          133
+        ]
+      ]
+    },
+    {
+      "id": "E77",
+      "kind": "source",
+      "path": "app/api/v1/ai/workbench/runs/[id]/evaluation/route.ts",
+      "symbol": "confirmedMemoryExpectations",
+      "line_start": 1,
+      "line_end": 430,
+      "entry_symbol_line": 161,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "888b53913e6e4008a85e4dc8e531e8f4186775cf956885d6bda4d241ba9d4b03",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/app/api/v1/ai/workbench/runs/[id]/evaluation/route.ts#L161",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          150,
+          181
+        ],
+        [
+          181,
+          260
+        ],
+        [
+          300,
+          325
+        ],
+        [
+          301,
+          430
+        ],
+        [
+          346,
+          395
+        ]
+      ]
+    },
+    {
+      "id": "E78",
+      "kind": "source",
+      "path": "lib/ai/evals/saved-semantic-review.ts",
+      "symbol": "matchingSavedSemanticReview",
+      "line_start": 1,
+      "line_end": 21,
+      "entry_symbol_line": 4,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "c4cf913a70d0cb6248d24c98dbfc582baf3911df2085223518f9ac39753441cc",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/evals/saved-semantic-review.ts#L4",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          4,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "E79",
+      "kind": "source",
+      "path": "lib/ai/integrations/http.ts",
+      "symbol": "integrationFetch",
+      "line_start": 1,
+      "line_end": 28,
+      "entry_symbol_line": 5,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "c73110d965d7289428d4ac277c83b91dbc80c3c27768cba2d32970706c6575ff",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/integrations/http.ts#L5",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          4,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "E80",
+      "kind": "source",
+      "path": "app/api/v1/ai/integrations/route.ts",
+      "symbol": "PATCH",
+      "line_start": 1,
+      "line_end": 163,
+      "entry_symbol_line": 69,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "1ce5c6c7c4d8db8e6c840fa0fc5d5c16adb14298387f3855c36918970e9fc9c3",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/app/api/v1/ai/integrations/route.ts#L69",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          12,
+          18
+        ],
+        [
+          42,
+          53
+        ],
+        [
+          69,
+          119
+        ]
+      ]
+    },
+    {
+      "id": "E81",
+      "kind": "source",
+      "path": "app/api/v1/ai/customer-memory/route.ts",
+      "symbol": "remote_request_settled",
+      "line_start": 1,
+      "line_end": 149,
+      "entry_symbol_line": 96,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "1768fcd62850e8831c338681b232137d0ed3fd1dbcefdd4a1a84266d52e0c8bb",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/app/api/v1/ai/customer-memory/route.ts#L96",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          93,
+          127
+        ]
+      ]
+    },
+    {
+      "id": "E82",
+      "kind": "source",
+      "path": "supabase/migrations/20261002031000_0406_ai_customer_memories.sql",
+      "symbol": "fn_ai_memory_org_delete_guard",
+      "line_start": 1,
+      "line_end": 66,
+      "entry_symbol_line": 53,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "03cc9bd93205f126103096b342cb4ab25d7b6dc3c99fa65e4a67f50ba76056dc",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/supabase/migrations/20261002031000_0406_ai_customer_memories.sql#L53",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          27,
+          65
+        ]
+      ]
+    },
+    {
+      "id": "E83",
+      "kind": "source",
+      "path": "lib/event-log/drain.ts",
+      "symbol": "drainEventLog",
+      "line_start": 1,
+      "line_end": 355,
+      "entry_symbol_line": 119,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "934d70d1c5f09750cae783bc4c5c1eae3be8a779d831b74b9921fda8245d5479",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/event-log/drain.ts#L119",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          119,
+          165
+        ],
+        [
+          233,
+          246
+        ],
+        [
+          275,
+          317
+        ]
+      ]
+    },
+    {
+      "id": "E84",
+      "kind": "source",
+      "path": "app/api/v1/cron/ai-integration-drain/route.ts",
+      "symbol": "drainEventLog",
+      "line_start": 1,
+      "line_end": 44,
+      "entry_symbol_line": 9,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "0069a9adb20a1e77aeb31802db3d696c292f10a663b80fa01d3cc6d2b97c6521",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/app/api/v1/cron/ai-integration-drain/route.ts#L9",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          24,
+          40
+        ]
+      ]
+    },
+    {
+      "id": "E85",
+      "kind": "source",
+      "path": "lib/ai/integrations/db.ts",
+      "symbol": "integrationQuery",
+      "line_start": 1,
+      "line_end": 21,
+      "entry_symbol_line": 4,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "c844ab5b59eb0d0e49b86408379cb5ebcdbb78103ff2b4c77ff64cecdeb6f18a",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/integrations/db.ts#L4",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          3,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "E86",
+      "kind": "source",
+      "path": "lib/ai/agents/mission-budget.ts",
+      "symbol": "loadMissionBudgetUsage",
+      "line_start": 1,
+      "line_end": 88,
+      "entry_symbol_line": 20,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "53a8613e9527ebd867be5dad59dfdd414ef6f01daeec36b6b6a1d57524e8914e",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/mission-budget.ts#L20",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          20,
+          58
+        ],
+        [
+          62,
+          87
+        ]
+      ]
+    },
+    {
+      "id": "E87",
+      "kind": "source",
+      "path": "lib/ai/agents/collaboration.ts",
+      "symbol": "collaborationPlanForMission",
+      "line_start": 1,
+      "line_end": 189,
+      "entry_symbol_line": 149,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "c9ec81468724cc52f1e3361a0be728fccfadffa33a89d3bf3451b09a8258353d",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/collaboration.ts#L149",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          142,
+          174
+        ]
+      ]
+    },
+    {
+      "id": "E88",
+      "kind": "source",
+      "path": "lib/ai/agents/evidence-claims.ts",
+      "symbol": "extractToolClaims",
+      "line_start": 1,
+      "line_end": 172,
+      "entry_symbol_line": 128,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "a38eea423c66957919d5d7825c44b50d4ca47cfac635d996166081278dd3f861",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/evidence-claims.ts#L128",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          48,
+          74
+        ],
+        [
+          128,
+          172
+        ]
+      ]
+    },
+    {
+      "id": "E89",
+      "kind": "source",
+      "path": "lib/agent-engine/agent/context-builder.ts",
+      "symbol": "ritualBlocks",
+      "line_start": 1,
+      "line_end": 242,
+      "entry_symbol_line": 12,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "716beb8b830108c3a48a285aecc856139a9406b65bb14c432c2eb39ae64b9973",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agent-engine/agent/context-builder.ts#L12",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          35,
+          64
+        ],
+        [
+          90,
+          111
+        ],
+        [
+          116,
+          160
+        ]
+      ]
+    },
+    {
+      "id": "E90",
+      "kind": "source",
+      "path": "lib/agent-engine/agent/inbound-turn.ts",
+      "symbol": "createInboundTurnHandler",
+      "line_start": 1,
+      "line_end": 2989,
+      "entry_symbol_line": 2885,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "2b05cbe1d1ad66b6fd9f80670a736b7c8a9553b87b720777307b317342fa3340",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agent-engine/agent/inbound-turn.ts#L2885",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          2968,
+          2989
+        ]
+      ]
+    },
+    {
+      "id": "E91",
+      "kind": "source",
+      "path": "lib/ai/evals/evaluate-mission.ts",
+      "symbol": "verifyCustomerDelivery",
+      "line_start": 1,
+      "line_end": 388,
+      "entry_symbol_line": 160,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "29255439c733de69c9143f7ecba5a239e7f1f03447811122b18271ec30399bdf",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/evals/evaluate-mission.ts#L160",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          160,
+          195
+        ],
+        [
+          199,
+          252
+        ],
+        [
+          273,
+          387
+        ]
+      ]
+    },
+    {
+      "id": "E92",
+      "kind": "source",
+      "path": "lib/ai/evals/mission-acceptance-contract.ts",
+      "symbol": "missionAcceptanceContractSchema",
+      "line_start": 1,
+      "line_end": 28,
+      "entry_symbol_line": 13,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "8e84ba51583e1767d9f3b318058fd5f5d67b907275d11c63ce538aceaf924996",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/evals/mission-acceptance-contract.ts#L13",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          1,
+          28
+        ]
+      ]
+    },
+    {
+      "id": "E93",
+      "kind": "source",
+      "path": "lib/ai/evals/evidence-provenance.ts",
+      "symbol": "auditWorkbenchEvidenceProvenance",
+      "line_start": 1,
+      "line_end": 139,
+      "entry_symbol_line": 78,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "26dcdf510654a7a254d0c076ad2b91a9c01ef65ff299dba8bda426eb7cd91120",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/evals/evidence-provenance.ts#L78",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          73,
+          138
+        ]
+      ]
+    },
+    {
+      "id": "E94",
+      "kind": "source",
+      "path": "lib/ai/evals/run-evaluation.ts",
+      "symbol": "runAgentEvaluation",
+      "line_start": 1,
+      "line_end": 78,
+      "entry_symbol_line": 24,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "389d5e3585100c8ed8a6818aa252409766bc65d5202ac41093e6bde9d733198b",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/evals/run-evaluation.ts#L24",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          17,
+          76
+        ]
+      ]
+    },
+    {
+      "id": "E95",
+      "kind": "source",
+      "path": "tests/agent-runtime/fixtures/workbench-eval-golden.ts",
+      "symbol": "WORKBENCH_EVAL_GOLDEN_CASES",
+      "line_start": 1,
+      "line_end": 319,
+      "entry_symbol_line": 59,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "eadd5ecb500900459042fb42389b1d3c346b22c72d356431a8440d20bd1cd00d",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/tests/agent-runtime/fixtures/workbench-eval-golden.ts#L59",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          61,
+          95
+        ],
+        [
+          99,
+          135
+        ],
+        [
+          137,
+          230
+        ],
+        [
+          239,
+          319
+        ]
+      ]
+    },
+    {
+      "id": "E96",
+      "kind": "source",
+      "path": "lib/ai/evals/golden-corpus.test.ts",
+      "symbol": "WORKBENCH_EVAL_GOLDEN_CASES",
+      "line_start": 1,
+      "line_end": 27,
+      "entry_symbol_line": 5,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "7d893ab84ffa2ab27a5ad56280e04efdd6ab811156fab40a69f9a8eb488c55e3",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/evals/golden-corpus.test.ts#L5",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          7,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "E97",
+      "kind": "source",
+      "path": "lib/agent-engine/edge/crm/drain.ts",
+      "symbol": "wakeMissionsFromInbound",
+      "line_start": 1,
+      "line_end": 522,
+      "entry_symbol_line": 25,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "75e08b13937ca97c424dc48b47d622086b19cd2c929a47efc99ed4591851415c",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agent-engine/edge/crm/drain.ts#L25",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          337,
+          354
+        ]
+      ]
+    },
+    {
+      "id": "E98",
+      "kind": "source",
+      "path": "lib/ai/agents/mission-wake.ts",
+      "symbol": "wakeMissionsFromInbound",
+      "line_start": 1,
+      "line_end": 235,
+      "entry_symbol_line": 22,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "cf2888f82c3695987f073dd65bd849655868c2e7b745e746c80bae716b8de08c",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/mission-wake.ts#L22",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          22,
+          67
+        ],
+        [
+          70,
+          115
+        ],
+        [
+          133,
+          172
+        ],
+        [
+          174,
+          226
+        ]
+      ]
+    },
+    {
+      "id": "E99",
+      "kind": "source",
+      "path": "lib/ai/agents/mission-deadlines.ts",
+      "symbol": "expireDueMissionWaits",
+      "line_start": 1,
+      "line_end": 37,
+      "entry_symbol_line": 5,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "16e749b0095b542dfdd247dee27385185de16f7f4ce916bbaf37893367734ca7",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/mission-deadlines.ts#L5",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          4,
+          34
+        ]
+      ]
+    },
+    {
+      "id": "E100",
+      "kind": "source",
+      "path": "lib/ai/agents/mission-wake.test.ts",
+      "symbol": "wakeMissionsFromInbound",
+      "line_start": 1,
+      "line_end": 193,
+      "entry_symbol_line": 13,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "cb1fdd719eba6c0b1a36f248bdc3b56b732015b9ae76a0b1b77e9ab49646a228",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/mission-wake.test.ts#L13",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          94,
+          189
+        ]
+      ]
+    },
+    {
+      "id": "E101",
+      "kind": "source",
+      "path": "app/api/v1/ai/missions/[id]/follow-up/route.ts",
+      "symbol": "POST",
+      "line_start": 1,
+      "line_end": 80,
+      "entry_symbol_line": 19,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "7bbeb03fb2a1b5096b9c8077b48fd083b46d1a6d34c41eb8473b657d3e415d7b",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/app/api/v1/ai/missions/[id]/follow-up/route.ts#L19",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          18,
+          48
+        ]
+      ]
+    },
+    {
+      "id": "E102",
+      "kind": "source",
+      "path": "lib/ai/agents/mission-direction-fence.ts",
+      "symbol": "withMissionDirectionWriteFence",
+      "line_start": 1,
+      "line_end": 152,
+      "entry_symbol_line": 20,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "32d0d25dd45280f3dbf628cf2204c5c44a8fbbbc71f918a34b4e8cc4cd88e744",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/mission-direction-fence.ts#L20",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          20,
+          75
+        ]
+      ]
+    },
+    {
+      "id": "E103",
+      "kind": "source",
+      "path": "lib/ai/agents/mission-direction-consumption.ts",
+      "symbol": "directionReachedModel",
+      "line_start": 1,
+      "line_end": 183,
+      "entry_symbol_line": 48,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "f551265305c729390bb6d277055b0b3e9d33d4032be85e2605f3c82345328f9d",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/mission-direction-consumption.ts#L48",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          11,
+          59
+        ],
+        [
+          89,
+          175
+        ]
+      ]
+    },
+    {
+      "id": "E104",
+      "kind": "source",
+      "path": "lib/ai/agents/mission-direction-consumption.test.ts",
+      "symbol": "directionReachedModel",
+      "line_start": 1,
+      "line_end": 27,
+      "entry_symbol_line": 3,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "d9f63e43878fc69841c54105740e01fbd930f371e87035a57f35cbb0a3b961af",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/ai/agents/mission-direction-consumption.test.ts#L3",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          8,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "E105",
+      "kind": "source",
+      "path": ".github/workflows/release.yml",
+      "symbol": "abrir-pr-de-release",
+      "line_start": 1,
+      "line_end": 576,
+      "entry_symbol_line": 30,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "24c0e0c6759c5230f649be88684a54d6866d7d5ab32c3845fa4a8bf54a33d706",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/.github/workflows/release.yml#L30",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          1,
+          32
+        ],
+        [
+          87,
+          88
+        ]
+      ]
+    },
+    {
+      "id": "E106",
+      "kind": "source",
+      "path": "lib/release/fragmento.ts",
+      "symbol": "calcularBump",
+      "line_start": 1,
+      "line_end": 208,
+      "entry_symbol_line": 36,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "9c98027066a3ff7e6117c237e0d7b1cada0c6c3498ab8e1decbfca5a1d0f2f70",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/release/fragmento.ts#L36",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          22,
+          48
+        ],
+        [
+          186,
+          207
+        ]
+      ]
+    },
+    {
+      "id": "E107",
+      "kind": "source",
+      "path": "scripts/cortar-release.ts",
+      "symbol": "main",
+      "line_start": 1,
+      "line_end": 161,
+      "entry_symbol_line": 12,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "5945632fff2cb382897744a99dca2b151ff50fb48d97f51ff3f07d114636fc8b",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/scripts/cortar-release.ts#L12",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          95,
+          149
+        ]
+      ]
+    },
+    {
+      "id": "E108",
+      "kind": "source",
+      "path": "lib/leads/risk-radar.ts",
+      "symbol": "classifyRisk",
+      "line_start": 1,
+      "line_end": 108,
+      "entry_symbol_line": 70,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "90d159c7a78a86294210075e7125d365e7c7acd6709b4f4c047a533e913ca29c",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/leads/risk-radar.ts#L70",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          24,
+          43
+        ],
+        [
+          46,
+          90
+        ]
+      ]
+    },
+    {
+      "id": "E109",
+      "kind": "source",
+      "path": "lib/leads/risk-worker.ts",
+      "symbol": "observaTravessias",
+      "line_start": 1,
+      "line_end": 210,
+      "entry_symbol_line": 82,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "1ab72c21bc32b42ab9cf34e3997edf2638c540fbe52b180a2b6b6b237f4f574c",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/leads/risk-worker.ts#L82",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          11,
+          29
+        ],
+        [
+          82,
+          149
+        ]
+      ]
+    },
+    {
+      "id": "E110",
+      "kind": "source",
+      "path": "lib/leads/risk-since.ts",
+      "symbol": "sinceDoBucket",
+      "line_start": 1,
+      "line_end": 61,
+      "entry_symbol_line": 23,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "ff4411fb79261d3abe7554cdef8f180302d505a9f3456710b70f414fa0623513",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/leads/risk-since.ts#L23",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          3,
+          56
+        ]
+      ]
+    },
+    {
+      "id": "E111",
+      "kind": "source",
+      "path": "supabase/migrations/20260725080000_0078_estado_de_risco_do_negocio.sql",
+      "symbol": "crm_lead_risk_states",
+      "line_start": 1,
+      "line_end": 101,
+      "entry_symbol_line": 37,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "de9fd86405426213528e4cf11d8eece71ead94a2dfa5e7500c76a6760ea03070",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/supabase/migrations/20260725080000_0078_estado_de_risco_do_negocio.sql#L37",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          15,
+          53
+        ],
+        [
+          68,
+          85
+        ]
+      ]
+    },
+    {
+      "id": "E112",
+      "kind": "source",
+      "path": "lib/leads/score-formula.ts",
+      "symbol": "calculaScore",
+      "line_start": 1,
+      "line_end": 280,
+      "entry_symbol_line": 136,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "17f7e3d1eef9c4c0d9c4ef28bd9e65f47c4d0648749a78613e0a778eac83c4f6",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/leads/score-formula.ts#L136",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          4,
+          14
+        ],
+        [
+          136,
+          170
+        ],
+        [
+          228,
+          279
+        ]
+      ]
+    },
+    {
+      "id": "E113",
+      "kind": "source",
+      "path": "lib/leads/score-writer.ts",
+      "symbol": "recalculaScoreDoLead",
+      "line_start": 1,
+      "line_end": 137,
+      "entry_symbol_line": 26,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "099ed39933bd11505cb734cc216397b3087d3dcdc0bc27f2df2395503675c732",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/leads/score-writer.ts#L26",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          26,
+          63
+        ],
+        [
+          90,
+          125
+        ]
+      ]
+    },
+    {
+      "id": "E114",
+      "kind": "source",
+      "path": "lib/kanban/score-band.ts",
+      "symbol": "resolveBand",
+      "line_start": 1,
+      "line_end": 128,
+      "entry_symbol_line": 94,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "cccaf20a5d3376a8f51a845e2479dbf2fa38dd120d274428212d7acdf0e50eee",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/kanban/score-band.ts#L94",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          23,
+          59
+        ],
+        [
+          86,
+          119
+        ]
+      ]
+    },
+    {
+      "id": "E115",
+      "kind": "source",
+      "path": "supabase/migrations/20260725070000_0077_evidencia_do_score_uma_fonte_so.sql",
+      "symbol": "crm_lead_scores_needs_reason",
+      "line_start": 1,
+      "line_end": 65,
+      "entry_symbol_line": 47,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "b7bcc651c7441b0d6e3b7c96ecd16f60ad5f2ab4eef90186c6c080b54e148a69",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/supabase/migrations/20260725070000_0077_evidencia_do_score_uma_fonte_so.sql#L47",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          1,
+          28
+        ],
+        [
+          46,
+          64
+        ]
+      ]
+    },
+    {
+      "id": "E116",
+      "kind": "source",
+      "path": "lib/agenda/horarios-livres.ts",
+      "symbol": "unirFaixas",
+      "line_start": 1,
+      "line_end": 433,
+      "entry_symbol_line": 20,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "bb499e13d211a15037e66fb4eb38fce20736b08f0008f5a52f692cdf9b847ebe",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agenda/horarios-livres.ts#L20",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          192,
+          208
+        ],
+        [
+          212,
+          230
+        ],
+        [
+          244,
+          259
+        ],
+        [
+          301,
+          312
+        ],
+        [
+          353,
+          405
+        ]
+      ]
+    },
+    {
+      "id": "E117",
+      "kind": "source",
+      "path": "lib/agenda/ocupados.ts",
+      "symbol": "ocupadosDoDono",
+      "line_start": 1,
+      "line_end": 207,
+      "entry_symbol_line": 97,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "f2315983fceeba90ee74bc687a4ddf57167f13de19350a4063613a38f2e15b73",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/agenda/ocupados.ts#L97",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          61,
+          87
+        ],
+        [
+          97,
+          147
+        ],
+        [
+          177,
+          206
+        ]
+      ]
+    },
+    {
+      "id": "E118",
+      "kind": "source",
+      "path": "lib/extensions/capacidades.ts",
+      "symbol": "PORTA_DA_CAPACIDADE",
+      "line_start": 1,
+      "line_end": 89,
+      "entry_symbol_line": 56,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "9f5fcb3c1bb3d25dc8b23a4416f441e57be95528c3a13c2c7745403d3881da45",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/extensions/capacidades.ts#L56",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          23,
+          67
+        ]
+      ]
+    },
+    {
+      "id": "E119",
+      "kind": "source",
+      "path": "lib/extensions/service.ts",
+      "symbol": "installExtension",
+      "line_start": 1,
+      "line_end": 1028,
+      "entry_symbol_line": 683,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "1b2611e8f03047a513e327eefa16c0135bc3d1962bc1a1ca8ea943826cd6f8a7",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/extensions/service.ts#L683",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          683,
+          738
+        ],
+        [
+          779,
+          790
+        ]
+      ]
+    },
+    {
+      "id": "E120",
+      "kind": "source",
+      "path": "supabase/migrations/20260917120000_0271_extensoes_declarativas.sql",
+      "symbol": "fn_extensions_prepare_install",
+      "line_start": 1,
+      "line_end": 706,
+      "entry_symbol_line": 241,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "753d3a3d5058e4e5ddf14e3b82925820b60d032b28431c7e816a1cc15bf95781",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/supabase/migrations/20260917120000_0271_extensoes_declarativas.sql#L241",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          242,
+          320
+        ],
+        [
+          474,
+          531
+        ]
+      ]
+    },
+    {
+      "id": "E121",
+      "kind": "source",
+      "path": "supabase/migrations/20260918011500_0282_extensoes_perfil_v2.sql",
+      "symbol": "fn_extensions_finish_install",
+      "line_start": 1,
+      "line_end": 317,
+      "entry_symbol_line": 132,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "05398e9742d357ca08f4aa0e534a19e0d232e7a1927a18c74c9864abd5224758",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/supabase/migrations/20260918011500_0282_extensoes_perfil_v2.sql#L132",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          132,
+          242
+        ]
+      ]
+    },
+    {
+      "id": "E122",
+      "kind": "source",
+      "path": "lib/extensions/http.ts",
+      "symbol": "requireExtensionOrganization",
+      "line_start": 1,
+      "line_end": 222,
+      "entry_symbol_line": 112,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "64bdaee8d134a1a169e878ce0dff9a9801bf304b27a23b17957a485f463a4b38",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/lib/extensions/http.ts#L112",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          107,
+          127
+        ]
+      ]
+    },
+    {
+      "id": "E123",
+      "kind": "source",
+      "path": "hostgator-setup-kit/install.sh",
+      "symbol": "decide_proxy",
+      "line_start": 1,
+      "line_end": 2298,
+      "entry_symbol_line": 594,
+      "anchor_scope": "whole_file_with_entry_symbol",
+      "sha256": "5671017b06bc9502173387cdd6a92d3517d96f4c3d81724e56209db4ab9f104c",
+      "commit": "679e09e80878dff7b1c79b8537317b2b9e355331",
+      "observed_at": "2026-10-07",
+      "url": "https://github.com/helsome/AiNativeCrm/blob/679e09e80878dff7b1c79b8537317b2b9e355331/hostgator-setup-kit/install.sh#L594",
+      "scope": "Fixed-commit static inspection; no CRM application or real-service rerun",
+      "claim_line_ranges": [
+        [
+          594,
+          620
+        ]
+      ]
+    }
+  ],
+  "ownership_claims": [],
+  "quantitative_claims": [],
+  "technical_claims": [
+    {
+      "id": "T-FS01",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "围绕多人协同推进商机的场景，将 Kanban 拖拽的乐观更新与服务端乐观并发控制串联：请求携带记录版本，冲突后回滚并重读，成功后回填服务端状态，避免界面继续使用过期版本。",
+      "evidence_ids": [
+        "E01",
+        "E02"
+      ],
+      "limitations": "证明此移动路径，不证明所有写入口均具备 OCC；未测吞吐或冲突率",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-FS02",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对 WhatsApp 客户消息持续到达而销售会切换页面的场景，为 Inbox 组合 Supabase Realtime、分页缓存失效和失焦返回重读，并保留订阅异常时的重同步路径，让消息界面能够重新收敛到服务端记录。",
+      "evidence_ids": [
+        "E03",
+        "E04"
+      ],
+      "limitations": "消息落库/queued 不等于客户已收到；不宣称零丢失、毫秒延迟或全渠道一致性",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-FS03",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "围绕销售录入客户资料的工作流，组织 React 表单、字段校验与 Next.js API 的创建链路，在服务端重新检查输入和组织权限，将可编辑的表单状态与可信的 CRM 记录分开。",
+      "evidence_ids": [
+        "E05",
+        "E06",
+        "E10"
+      ],
+      "limitations": "不概括为全部联系人字段/标签操作无缺陷；字段清空和部分编辑交互仍需专项验收",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-FS04",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "将可视化跟进编排与版本化发布结合：界面维护流程图，发布后客户入组固定流程版本和服务上下文，使后续编辑与既有客户的执行实例保持明确边界。",
+      "evidence_ids": [
+        "E07",
+        "E08",
+        "E54"
+      ],
+      "limitations": "有实现不等于每个节点、导航或实际发送均验收；流程发布与 Agent 发布是不同版本机制",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-FS05",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对配置保存成功但列表重读延迟的交互问题，使用服务器返回的脱敏记录更新 TanStack Query 缓存并取消旧读取，随后继续校验服务端状态，避免把请求仍在等待或失败伪装成保存成功。",
+      "evidence_ids": [
+        "E09",
+        "E50"
+      ],
+      "limitations": "仅此类已核实 mutation；不读取或展示真实密钥；性能改善无量化",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-FS06",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "为 CRM 智能工作台建立以 Run 为单位的交互与状态呈现，将任务、工具观察、提案和评估关联到持久执行记录，便于销售复核某次分析的输入范围与结果来源。",
+      "evidence_ids": [
+        "E51",
+        "E22",
+        "E35"
+      ],
+      "limitations": "每次发送创建独立 Run；不能写成自动多轮上下文或任意 ChatGPT 式连续会话",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BE01",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "围绕多商家 CRM 的数据隔离要求，在 API 入口从可信会话解析组织并读取数据库角色，配合 RLS 与资源组织过滤，使客户资料和商机操作不依赖浏览器传入的租户声明。",
+      "evidence_ids": [
+        "E10",
+        "E02",
+        "E06"
+      ],
+      "limitations": "service_role 会绕过 RLS，仍须逐路由核对 organization_id；不能声称零漏洞或合规认证",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BE02",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "在 PostgreSQL 持久作业队列中使用事件标识去重，对带客户标识的作业按串行通道配合 SKIP LOCKED 抢占，并在短事务内协调领取容量，使任务状态和已声明的并发范围可追踪。",
+      "evidence_ids": [
+        "E11",
+        "E12"
+      ],
+      "limitations": "SQL 为持久队列，Redis 不是队列事实源；NULL contact_id 作业按自身 id 分 lane，普通 Workbench 即属此类；同客户串行不覆盖全部作业，事件去重不等于跨系统 exactly-once",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BE03",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对长任务超时和 Worker 重启后的晚到执行，在关键副作用前核对作业、Worker 与领取时间，检测到租约失效时拒绝继续，并保留持久状态用于诊断与恢复。",
+      "evidence_ids": [
+        "E12",
+        "E13",
+        "E22"
+      ],
+      "limitations": "Workbench 部分检查和状态更新为分开请求，存在检查后变化窗口；不能承诺所有写入事务内 fencing，也不能撤回已发出的远程请求",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BE04",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对 WhatsApp 通道配置和 provider 能力差异，设置渠道适配边界并在发送入口区分归档、未就绪与排队状态，避免以一个通用成功状态掩盖外部消息尚未交付。",
+      "evidence_ids": [
+        "E14",
+        "E15"
+      ],
+      "limitations": "只写核实的 provider 和能力；不能包装为全渠道统一收发或真实客户已送达",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BE05",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "在辅助 CRM 回复路径中，将待确认草稿与独立发送作业分离，由正式消费者复核状态后执行外部发送并记录结果，保留重试与人工复核的边界。",
+      "evidence_ids": [
+        "E16",
+        "E11",
+        "E50"
+      ],
+      "limitations": "辅助回复路径存在，不等于 Workbench 普通文字已生成 send_message 提案；历史受控 receiver 不等于真实 WhatsApp 验收",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BE06",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "**外部服务与组织绑定**：为独立部署的 Mem0、WeKnora 和 Langfuse 建立服务端安装绑定与管理员启用两层契约，限制目标 origin、知识库范围和独立观测项目，启用更新核对版本；界面区分配置就绪与实际连通，避免把租户元数据当作外部访问授权。",
+      "evidence_ids": [
+        "E55",
+        "E30",
+        "E34",
+        "E79",
+        "E80"
+      ],
+      "limitations": "不代表任意第三方已联通；不可把仓库配置例子当现网配置\n不是全服务 SSRF/供应商 ACL 认证；共享数据库资源仍会竞争；Mem0 user_id 不是独立 ACL，Langfuse metadata 也不是 ACL。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BE07",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "围绕销售人工暂停与自动跟进并发的情况，将执行实例、当前节点和服务上下文作为回写前提，以条件更新阻止晚到 Worker 覆盖暂停决定，并显式处理过期节点。",
+      "evidence_ids": [
+        "E17",
+        "E18",
+        "E08"
+      ],
+      "limitations": "只证明所列守卫；不把自动跟进等同于已实现全销售生命周期无人值守",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BE08",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对 CRM 自托管更新的数据库演进需求，维护版本化迁移与 baseline，并通过数据库不变量及带数据升级验证检查结构变化，避免将开发环境可用直接等同于部署完成。",
+      "evidence_ids": [
+        "E47",
+        "E50"
+      ],
+      "limitations": "历史升级报告不是本次部署；不写零停机、多数据库全兼容或备份恢复已演练",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG01",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "将 CRM 业务回合与模型执行解耦，以 Pi Agent Core 承载 Agent loop，由模型接入层处理 provider、租户 BYOK 和用量记录，使客户上下文、工具结果与业务政策不依赖单一模型 SDK。",
+      "evidence_ids": [
+        "E19",
+        "E20",
+        "E21",
+        "E46"
+      ],
+      "limitations": "不要只因安装 @ai-sdk 包就说主 Agent loop 用 Vercel AI SDK；各 provider 完整兼容矩阵未证明",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG02",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对 CRM 分析任务中断，持久化 Run 状态与 Pi 消息，在恢复时重新解析客户作用域并检查版本和租约，保留已观察材料，同时把不确定写入转交复核。",
+      "evidence_ids": [
+        "E22",
+        "E23",
+        "E13"
+      ],
+      "limitations": "恢复不等于所有副作用 exactly-once；普通 Workbench 发送提案生成链仍不完整",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG03",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对商机复盘的多角度分析，组织只读 specialist 子运行并持久化各自状态，汇总相同 CRM 字段和知识来源的版本分歧，让父 Agent 明确处理冲突和局部失败。",
+      "evidence_ids": [
+        "E24",
+        "E25",
+        "E50"
+      ],
+      "limitations": "确有独立子运行，仍不能宣称任意多 Agent 全自治；历史真实模型结果为 needs_review，specialist/resume 总预算非严格硬上限",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG04",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "将 Mission 续跑与直属专家调用归入同一用量账本，调用前核对累计 token、费用和未知成本，回合后检查剩余额度；Mission 专家串行以减少共享余额预检窗口，并保留预算不可核对与额度耗尽的独立原因。",
+      "evidence_ids": [
+        "E20",
+        "E26",
+        "E53",
+        "E50",
+        "E86",
+        "E87",
+        "E22"
+      ],
+      "limitations": "不是每次 provider 请求前的硬成本预留；单次请求、specialist、resume 聚合可能超剩余额度；不写绝不超预算\n无请求级原子额度预留，单次生成仍可超余额；并发入口不能保证全局硬预算；不是任意深度子树聚合。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG05",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "按 CRM 工具的业务影响区分只读查询、可逆记录更新和外部动作，为各类工具设置不同的执行与审批边界，使销售分析与可能影响客户的操作不会共享同一授权假设。",
+      "evidence_ids": [
+        "E27",
+        "E22",
+        "E56"
+      ],
+      "limitations": "当前 start/resume candidates=[]，普通文字不产出可发送提案；不能写全链路审批发送闭环",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG06",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对恢复执行仍可能沿用旧公司政策的问题，将组织记忆按发布版本加载并记录来源，恢复时以新解析的政策重组系统指令，同时保留历史工具结果与执行上下文。",
+      "evidence_ids": [
+        "E28",
+        "E23",
+        "E19"
+      ],
+      "limitations": "组织政策、客户偏好和公司 Wiki 权威不同；发布版本不保证政策内容本身正确",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG07",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对同一客户跨会话和服务阶段的历史混用风险，将 checkpoint 绑定组织、客户、会话及服务版本，读取后再次验证上下文与匿名化状态，避免把残余历史重新暴露给当前任务。",
+      "evidence_ids": [
+        "E29"
+      ],
+      "limitations": "checkpoint revision 是来源，不意味着 Workbench 已能 CAS 写 checkpoint；不等于自动长期语义记忆",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG08",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "**客户记忆与可降级读取**：为销售跨会话延续客户偏好，将外置 Mem0 限定为确认事实的排序投影；读取先取 SQL，远端命中核对所属标识与内容哈希后仅调整本地顺序，返回前重验隐私资格并标明覆盖。Mem0 停用或不可用时保留本地事实，避免把平台状态误写成客户事实不存在。",
+      "evidence_ids": [
+        "E30",
+        "E29",
+        "E50"
+      ],
+      "limitations": "不宣称自动 LLM 记忆提取已验收；客户偏好不能升级成公司折扣或报价政策\n读取上限50、返回上限10是配置边界，不是完整读取所有事实；不自动抽取全部聊天；Mem0 user_id 不是 ACL；infer:false 仍可能发生 embedding 成本。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG09",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "**检索证据与观察版本**：针对产品材料持续更新，分别保留本地检索片段的索引版本与内容哈希、外置 WeKnora 页面的观察清单哈希，并在统一证据中区分 provider 和版本类型；引用定位到本次观察的内容，避免把检索后的最新指针当作历史依据。",
+      "evidence_ids": [
+        "E31",
+        "E32",
+        "E76",
+        "E33"
+      ],
+      "limitations": "有引用不等于所有自然语言结论已被证据证明；不捏造检索准确率或转化率\n两种版本不是同一实体；raw score 不跨引擎比较；manifest 不是每份原文全文快照，也不保证每句自然语言被证明。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG10",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "**公司 Wiki 与可撤回证据**：接入外置 WeKnora 的只读 Wiki 搜索与页面接口，按服务端 KB 白名单和 Agent 授权资料范围核对已发布页面、原文状态及更新时间，记录页面版本和来源清单；重新查看证据时复验当前资料，隐藏撤回或改版材料，使产品依据与商业批准保持各自边界。",
+      "evidence_ids": [
+        "E33",
+        "E55",
+        "E50",
+        "E76"
+      ],
+      "limitations": "未证明自动生成/发布全闭环；Wiki 硬生成预算及完整发布审批尚未验收\n不是重建 WeKnora/自动上传/自动生成发布系统；外部 KB 必须统一组织可见，事后过滤 citation 无法消除泄露；派生知识不构成报价/交期批准；生成页数/硬预算未验收。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG11",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "**Trace 与安全观测投影**：为客户分析记录实际 Pi 模型流和工具执行边界，保留耗时、状态与用量，以 SQL outbox 向外置 Langfuse 投递白名单遥测；新执行创建 attempt，投递重试复用 ID 和时间，既有评测按指纹镜像为分数，使调用路径可检查且不额外触发 Judge。",
+      "evidence_ids": [
+        "E34",
+        "E35",
+        "E55",
+        "E19",
+        "E20"
+      ],
+      "limitations": "drain 完成不等于 Langfuse 落库成功；历史回读是本机合成场景，不证明当前连通或生产运行\n不是使用 Langfuse 的自动评测/训练系统；HTTP delivered 不证明最终 ClickHouse 落库；不导出 prompt/outputs/args/results/exception/PII；未实现 Langfuse 全量删除协调与备份擦除。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG12",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "先核对成功工具观察支持的来源与字段断言，再独立进行语义 Judge；以材料、profile/rubric 和模型身份限制报告复用，变化后拒绝旧评价，以更严格 verdict 合并结果，使语义高分无法覆盖来源或审批失败。",
+      "evidence_ids": [
+        "E35",
+        "E36",
+        "E52",
+        "E50",
+        "E77",
+        "E78",
+        "E34",
+        "E93",
+        "E94"
+      ],
+      "limitations": "Judge 分数不是客户效果、真理或生产门禁替代；历史总评仍 needs_review\n并非对全数据库自动判真；仅已观察联系人且受读取上限；ID 覆盖不证明语义或业务完成；Langfuse 分数是 CRM Eval 镜像。\n只核允许字段当次观察，不证明任意自由文本或当前 CRM 行未变化；Judge 不是业务真理或生产门禁，缓存不是自动优化。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-IM01",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "面向商家内部飞书协作，预留显式身份绑定接口，将外部成员映射到 CRM 组织及有效成员，避免根据显示名或聊天文本推断访问权限。",
+      "evidence_ids": [
+        "E37",
+        "E38"
+      ],
+      "limitations": "接口代码已存在，但真实企业安装/绑定未验收；不称已经接入客户企业",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-IM02",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "为飞书内部事实回传接口设计验签与持久接收链路：先核对租户、线程及成员映射，将加密内容与异步作业同事务提交，再由 Worker 处理，避免 webhook 等待模型执行。",
+      "evidence_ids": [
+        "E38",
+        "E39",
+        "E42"
+      ],
+      "limitations": "Feishu 使用 timestamp+nonce+encryptKey+rawBody 的 SHA-256 签名，不要写成 HMAC；尚无真实飞书端到端验收",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-IM03",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "在飞书内部提问接口中，将经理确认、问题内容和目标成员绑定后写入持久 outbox，由 Worker 执行投递并记录回执，保留幂等冲突与待复核状态。",
+      "evidence_ids": [
+        "E40",
+        "E41"
+      ],
+      "limitations": "代码级接口；未验证真实企业投递；不能写成飞书卡片审批或通用 OA 审批引擎",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-IM04",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "在持续商机任务的内部协作接口中，将飞书回复作为带来源的事实输入触发受限续跑，重新检查任务、身份和期限；内部补充不自动转化为报价或 WhatsApp 外发批准。",
+      "evidence_ids": [
+        "E43",
+        "E42",
+        "E40"
+      ],
+      "limitations": "Feishu 接口未真机验收；普通 Workbench 外发生产者缺口仍在；不把整条链写成已落地闭环",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-QA01",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "为 CRM 建立单元、数据库不变量和关键浏览器流程的分层验证，保留真实模型失败与修复复验记录，将构建通过、运行完成和业务仍待复核分别记录。",
+      "evidence_ids": [
+        "E46",
+        "E50"
+      ],
+      "limitations": "继承测试资产不能归为本人；历史全量日志不代表当前 commit 全套重跑；测试数不能当业务提升",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-QA02",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对报价与交期确认，设计结构化条款验收组件，将批准原文、发送回执、同渠道确认信息与已验签入站记录对应，拒绝只凭外部消息 ID 推断客户已接受条款。",
+      "evidence_ids": [
+        "E44",
+        "E45",
+        "E50"
+      ],
+      "limitations": "组件与定向证据，不证明普通 Workbench 发送链闭合、客户真实联调、法律身份或所有自由文本条件已确认",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AR01",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "将 CRM Agent 拆分为 Pi 执行内核、业务 Harness 与持久 Worker 三层：Pi 驱动模型和工具循环，Harness 约束客户作用域、工具效果与结果提交，Worker 管理队列和租约，使模型推理、业务授权与任务恢复各有明确边界。",
+      "evidence_ids": [
+        "E19",
+        "E20",
+        "E22",
+        "E23",
+        "E11",
+        "E13",
+        "E27"
+      ],
+      "limitations": "分层代码已存在；普通 Workbench 外发生产者仍未接通，不意味着所有执行/恢复路径完整验收",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AR02",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对长任务崩溃和取消后的晚到结果，在副作用前检查租约并为收尾更新附状态条件；将可能已完成但未记账的业务写入标为对账状态，恢复时转 partial 并保留原因，避免直接重放未知副作用。",
+      "evidence_ids": [
+        "E11",
+        "E12",
+        "E13",
+        "E22",
+        "E23"
+      ],
+      "limitations": "普通 Workbench 未传客户 lane；其租约检查与部分 Run 写入是分开请求，存在检查后状态变化窗口，不保证全部状态写入都有事务内 CAS/fence；外部 exactly-once、撤回已发请求和严格 provider 预算均不成立\n协作式取消不能撤回已发请求；租约检查与部分写入分离，不是全局原子 fencing 或外部 exactly-once；普通 Workbench 外发尚未闭合。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AR03",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "为商机评审建立结构化证据契约，用字段值 hash 和来源 revision 区分事实冲突、知识版本变化与互补片段；汇总保留 child partial 和冲突位置，专家只读、父流程承接受控动作，避免多份答案成为未经核实的统一结论。",
+      "evidence_ids": [
+        "E24",
+        "E25",
+        "E27",
+        "E22",
+        "E50",
+        "E88"
+      ],
+      "limitations": "父流程受控写入只指此 Agent 协作拓扑，不是整个 CRM 的全局单写者；普通 Workbench 外发未闭合，严格跨子运行预算未证明；历史多 Agent partial/needs_review\nparent_only 仅协作拓扑，不是全 CRM 单写者；attempt 条件未覆盖全部 runtime_state/业务写；hash claims 不证明所有文本已匿名化。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AR04",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "**上下文权威与记忆边界**：为跨会话客户调查分层装配政策、确认事实和服务状态，以 SQL 保存确认事实，Mem0 只排序已核对记录，WeKnora 只提供获准公司材料；checkpoint 声明早于当前消息，对档案未确认邮箱提示先核对聊天，将背景来源与时序显式化，避免旧摘要或派生知识替代当前事实及商业授权。",
+      "evidence_ids": [
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E89",
+        "E90"
+      ],
+      "limitations": "不证明自动长期记忆抽取；WeKnora 生成硬预算/完整发布人审未验收；checkpoint revision 不是 Workbench CAS 写入能力\n本次仅增强外置服务证据，沿用原候选组织政策/checkpoint 证据；不把 Mem0/WeKnora 全部上游功能算成 CRM 自研。\n提示契约不保证服从；条件提醒仅 email，不能扩大为所有空字段；不等于 checkpoint CAS。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AR05",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "**分层 Eval 与业务结果核验**：对客户任务分别保存运行观察、独立事实覆盖和显式语义 Judge，以 Langfuse 镜像脱敏调用路径及既有分数；Mission 核对审批、发送账本与 CRM 消息的身份和时点，并保留目标尚未独立验证的状态，使模型完成、发送记录和业务验收各有证据边界。",
+      "evidence_ids": [
+        "E34",
+        "E35",
+        "E36",
+        "E52",
+        "E44",
+        "E50",
+        "E77",
+        "E91",
+        "E92"
+      ],
+      "limitations": "Judge 分数不是准确率或商业提升；业务验收是具体契约而非通用智能判断；历史总体结果仍 needs_review，当前没有重跑\n运行样本为本机合成历史；不是 Langfuse 自动优化、自训练或外部评测平台自动发起的闭环。\n发送核验只证明本地账本/CRM 一致，不证明客户阅读；有限契约不涵盖自由文本验收；人工认可不是独立事实。真实渠道未验收，普通 Workbench 外发仍缺接线。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AR06",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "围绕 WhatsApp 对客沟通与飞书内部协作，按消息用途划分身份和副作用边界；飞书接口经成员/线程校验后将加密事实交给持久 Worker 续跑，内部回复不自动授予报价或对客发送权限，使跨系统协作仍受 CRM 授权约束。",
+      "evidence_ids": [
+        "E14",
+        "E15",
+        "E16",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E27"
+      ],
+      "limitations": "飞书为接口实现，真实企业端到端未验收；普通 Workbench 发送生产者断点仍在，不能写两渠道全闭环或飞书卡片审批",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BA01",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "将 AI 任务的请求接入与执行分离：API 完成鉴权、输入及 CRM 作用域校验后保存 Run 并入队，由 Worker 读取持久状态执行；对保存、入队和运行失败分别记录，让请求返回不被误认为业务任务完成。",
+      "evidence_ids": [
+        "E51",
+        "E22",
+        "E11",
+        "E10"
+      ],
+      "limitations": "Workbench Run/事件/enqueue 是分步写入及失败标记，不是单一原子事务；分离不是已证明的无限水平扩展或性能指标",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BA02",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "为多租户 CRM 建立贯穿 API 与 Worker 的可信组织作用域：入口从会话和成员关系解析权限，后台任务携带组织标识并在资源查询中复核，结合 RLS 与 service-role 路径的显式过滤，避免异步执行绕过租户边界。",
+      "evidence_ids": [
+        "E10",
+        "E51",
+        "E22",
+        "E25",
+        "E39"
+      ],
+      "limitations": "只证明已检查的调用路径；service_role 绕过 RLS，仍需逐入口审计，不能声称所有 API 零越权或合规认证",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BA03",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "在 PostgreSQL 队列中区分调度与执行所有权：对带客户标识的作业按串行通道去重，用 SKIP LOCKED 和短事务锁协调领取并发；队列结算携带 Worker/领取时间条件，Workbench 关键副作用另做租约复查，使不同层的执行权可检查。",
+      "evidence_ids": [
+        "E11",
+        "E12",
+        "E13",
+        "E22",
+        "E57"
+      ],
+      "limitations": "容量限制仅同一 PostgreSQL；普通 Workbench 为 NULL contact lane，按作业分 lane。队列结算的条件更新不能推广为全部 Run 写入的事务内 fence；前置检查与部分业务写入有时间窗口，远端 exactly-once 不保证",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BA04",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "按 CRM 场景选择一致性策略：飞书事实与作业同事务落库，商机编辑以版本条件更新暴露并发冲突，长期跟进固定流程版本并用状态守卫保护人工暂停，将原子接收、并发编辑和持续执行分别约束。",
+      "evidence_ids": [
+        "E39",
+        "E40",
+        "E02",
+        "E08",
+        "E17",
+        "E18"
+      ],
+      "limitations": "同事务仅限已核实飞书收发记录与 enqueue；Workbench 接入不是单事务；人工暂停守卫不是所有操作的全局强一致",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BA05",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "对外部系统集成保留分层失败语义：WhatsApp 通过渠道适配区分未就绪与排队，飞书内部接口以验签、事件去重和持久收发队列异步处理；将过期、重试耗尽和交付不确定记录为可复核状态，避免把 API 成功等同于消息送达。",
+      "evidence_ids": [
+        "E14",
+        "E15",
+        "E38",
+        "E39",
+        "E41",
+        "E42"
+      ],
+      "limitations": "不是同一套统一 omnichannel 总线；两渠道不同实现，飞书真实企业未验收；重试范围不能超出渠道幂等窗口；普通 Workbench 外发仍未闭合",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-DL01",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对客户档案、商机和知识分散在不同工具，模型调用易遗漏组织范围或参数约束，复用 MCP 与 Agent runtime 的领域 handler，让身份授权和工具返回受统一契约约束，基于Streamable HTTP 按请求装配 MCP Server；Zod 参数 Schema、Scope/Role 校验；运行时共享 handler 与审计，按已发布工具清单装配受限 Token，形成可授权、可审计的 CRM 工具入口，避免外部 MCP 与内部 Agent 各自维护一套领域逻辑。",
+      "evidence_ids": [
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E56"
+      ],
+      "limitations": "仅核实 MCP 与共享 handler；未核实 Agent 数据 CLI；不证明每个 handler 所有资源均已完整验收",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-EV01",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "将假引用、字段矛盾、知识缺证、专家 partial、截断及内部草稿泄漏整理为版本化样本，区分脱敏历史运行与合成边界，并用独立确认记忆 ID 校验读取覆盖；固定 verdict 与 finding codes，为人工迭代后的失败回归提供依据。",
+      "evidence_ids": [
+        "E35",
+        "E36",
+        "E52",
+        "E95",
+        "E96"
+      ],
+      "limitations": "测试源码已存在，本次未运行 CRM 单测；未证明自动优化或评测数据已全量接入 CI\nreal_run 指已存脱敏 fixture provenance，不是本次模型运行；无自动训练、改 prompt 或上线证据，不能写提升率/生产准确率。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-OP01",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对Web 交互、Agent 长任务和定时调度需要不同进程生命周期，部署依赖不能混同，分离应用与后台镜像及 Compose 服务，用进程级探针和重启策略承接部署，基于应用多阶段打包 Next standalone、资源与 PDF 依赖，runner 非 root；独立 TSX Worker 镜像；生产 Compose 划分 app/worker/scheduler 并配置资源与探针，形成可分别启动和检查的部署产物与服务边界。",
+      "evidence_ids": [
+        "E62",
+        "E63",
+        "E64"
+      ],
+      "limitations": "Worker 镜像不是多阶段且未设非 root USER；应用 TCP 探针不是业务健康；未构建或上线验收",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-OP02",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对CRM 数据 schema 与应用版本关联，更新失败可能留下服务和数据状态不一致，用显式版本、备份和 schema 顺序组织更新，把检查失败暴露给操作者，基于更新脚本检查版本与工作区、默认备份、先更新 schema 再拉取/构建服务，等待应用健康并报告结果；提供独立备份/恢复脚本，形成可检查的版本更新与故障反馈路径，使上线动作有明确前置条件。",
+      "evidence_ids": [
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71"
+      ],
+      "limitations": "交互继续或 --skip-backup 可跳过默认保护；不是原子部署、零停机或自动回滚；本次未执行上线/备份恢复",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-OP03",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "将持续检查、PR 镜像验证和人工发布分开，为部署镜像注入版本或提交标识，并按对既有安装的影响生成版本变更与升级提示，使交付门禁和操作员发布决策具有明确依据。",
+      "evidence_ids": [
+        "E65",
+        "E66",
+        "E105",
+        "E106",
+        "E107"
+      ],
+      "limitations": "流水线定义为静态证据；本次未运行；不是每次提交自动生产部署；镜像启动不等于真实业务健康\n本轮未执行 CI、构建、推送、版本切割或上线；PR 不推送镜像。release.yml 的 push-only 打标签及后续核验在现有触发器下不可达，不能声称合并自动打标签、自动推镜像或自动生产部署。tag 来源检查应限定到实际条件路径。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-DL02",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "**Embedding 凭据与知识索引契约**：针对组织在界面录入凭据后知识索引仍可能静默失效的问题，将索引和查询统一到组织级凭据解析，按用途绑定、组织凭据与安装配置逐级选择并返回来源；索引按文档复用解析结果，缺配置保留可见状态与重试，向量调用校验维度，让配置、后台索引与检索形成可检查的一致契约。",
+      "evidence_ids": [
+        "E72",
+        "E73",
+        "E74",
+        "E31"
+      ],
+      "limitations": "本轮未调用真实 Embedding 或运行索引；维度是契约值而非效果指标；embedText 有显式 model 覆盖入口，维度校验不能无条件证明语义模型相同；重试不等于索引完成",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-GW01",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "**Model Gateway 与组织 BYOK**：为客户调查和辅助任务的多模型选择建立统一网关，将组织配置、Agent 覆盖与用途绑定汇入同一决策；provider 或凭据变化时重新解析，校验组织归属及有效状态后即时解密，并在进入 Pi Runtime 前检查模型与参数，使面板选择、实际调用和用量记录有可追查的一致依据。",
+      "evidence_ids": [
+        "E20",
+        "E21",
+        "E75"
+      ],
+      "limitations": "本轮静态核查，未重新验证全部 provider；配置与支持名单不证明每个模型真实兼容；月度预检和 after-turn 预算不等于并发调用无超支或 provider 硬上限；不得将安全设计升级为绝无密钥泄漏",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BE09",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "**外部记忆同步与未知效果对账**：针对客户偏好同步超时仍可能迟到写入的问题，将 SQL 事实和同步事件同事务保存，并以单条回执和写入状态识别外部效果；未知 ADD 仅对账、经人工确认再结算。客户撤销立即清空本地正文，远端清理复读后才确认完成，未核实回执阻止组织删除。",
+      "evidence_ids": [
+        "E30",
+        "E81",
+        "E82"
+      ],
+      "limitations": "本地安全等待窗口不是远端完结证明，依赖人工确认；不保证 exactly-once 或自动补偿；当前检索删除不等于向量历史、导出和备份擦除；历史真实联调覆盖正常删除，未知/迟到窗口只有代码及契约测试存在，本次未重跑。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-BE10",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "**外部服务投递与业务事件隔离**：将 Mem0 同步和 Langfuse 观测投递划入独立消费通道，业务 drain 按事件类型排除外部批次；专用入口限制远端作业，停用保留待投递状态，失败进入有限退避与死信告警。投影重试复用观测 ID 和既有 Eval，使外部故障不直接占用客户业务消费批次。",
+      "evidence_ids": [
+        "E83",
+        "E84",
+        "E30",
+        "E34",
+        "E85",
+        "E19",
+        "E79"
+      ],
+      "limitations": "消费批次隔离不是资源完全隔离，仍共用数据库、进程和基础设施；无吞吐/SLA/长期故障注入验收；本地 enqueue 仍可能失败丢观测，不能承诺遥测永不丢失；HTTP ack 不等于目标落库。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG13",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "将客户回复接入 Mission 接续：先核会话资格与唯一等待任务，事务内落新 Run、唤醒账本及队列，已领取事件不再触发该路径的普通回合；多商机歧义和等待超时转 needs_review，避免任意归属回复或把等待结束判为成功。",
+      "evidence_ids": [
+        "E97",
+        "E98",
+        "E99",
+        "E57",
+        "E100"
+      ],
+      "limitations": "只支持文本唤醒；歧义返回 false，普通渠道后续仍可能执行，不能说全局禁止回复；客户回复不是授权或成功；并发/真实渠道验收未执行。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-AG14",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "为负责人补充方向建立 revision 续跑链：幂等接收，取消旧运行/待执行动作、失效草稿并暂停旧发送；以最终上下文探针和保存消息共同确认方向进入成功回合，将确认与运行状态同事务落库，避免把已保存文本误当模型已接收。",
+      "evidence_ids": [
+        "E101",
+        "E43",
+        "E102",
+        "E103",
+        "E19",
+        "E22",
+        "E104"
+      ],
+      "limitations": "只证明进入模型上下文，不证明理解/服从/业务达成；不是原 Pi turn 即时 steering，也不等于发送审批。Fence 仅参与锁协议的路径，自动 CRM action 不在同 SQL 业务写事务，不是全局隔离。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-FS07",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "为持续沉默的客户建立后台风险观察：按阶段预期时长、跟进和预约状态分类，将风险单独持久化且仅在档位变化时写入，避免周期刷新触碰线索编辑版本；区分风险开始与检测时刻，并隔离单条写入失败，使风险提示与销售操作保持一致。",
+      "evidence_ids": [
+        "E108",
+        "E109",
+        "E110",
+        "E111"
+      ],
+      "limitations": "静态机制证据，未运行 worker 或界面；风险是规则分类，不是预测模型，提案出生不等于客户已被触达。源码注释中的事故与数量不能当作本人量化成果。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-FS08",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "将客户评分改为带来源的因子计算：让分值、解释和引用由同一组贡献项产生，无足够信号或可引用依据时清除旧分值；用逐级迟滞规则稳定冷暖分档，减少边界波动造成的状态跳变，使销售能够追问每一项评分依据。",
+      "evidence_ids": [
+        "E112",
+        "E113",
+        "E114",
+        "E115"
+      ],
+      "limitations": "公式与阈值是产品约定，未做预测校准，不能称成交概率准确率提升；本轮没有运行计算、数据库约束或 UI。checkpoint 不代表所有资格字段具有同类来源。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-FS09",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对预约与临时封锁改变时段网格、日历失联误报空闲的问题，以已发布窗口固定生成预约时段，将封锁与会议统一纳入带 buffer 的碰撞检查；保留未确认预约及失联日历的已知占用，并单独暴露过期与从未同步状态，让可约结果与界面提示共享明确语义。",
+      "evidence_ids": [
+        "E116",
+        "E117"
+      ],
+      "limitations": "只证明生成和占用判定，不宣称跨系统原子预约或彻底杜绝重复预约；未联调 Google、并发预约或 UI。当前不支持跨午夜窗口。主动 disconnected 不同于系统失效状态，不能称所有断开均占用。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-FS10",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "为 CRM 声明式扩展设计受控安装与激活：用宿主固定能力映射约束包可达入口，以目录快照、字节摘要和版本前置条件完成准备与提交；将全局版本切换和组织开关分离，并通过收据重放及数据库锁协调并发操作，保留可追溯的转换依据。",
+      "evidence_ids": [
+        "E118",
+        "E119",
+        "E120",
+        "E121",
+        "E122"
+      ],
+      "limitations": "不是可执行插件沙箱、任意代码市场或完整 SDK；扩展 revert 是一步历史指针交换，不是 CRM 自动回滚。权限改变时需拒绝切换。本轮未运行并发/数据库测试或真实下载。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    },
+    {
+      "id": "T-OP04",
+      "kind": "technical",
+      "status": "verified_code",
+      "statement": "针对自托管环境已有代理和同名 Compose 项目冲突，建立基于 Docker 元数据的安装预检：识别容器所属仓库树与代理网络，拒绝误接管另一份有效安装；统一解析应用总体健康状态，避免以容器启动或局部检查成功作为交付完成依据。",
+      "evidence_ids": [
+        "E68",
+        "E123"
+      ],
+      "limitations": "静态脚本证据，未运行 Docker、安装、更新或上线。显式接管可越过拒绝；degraded 允许可选服务未配置，不保证业务健康。不是原子部署、零停机或自动回滚。",
+      "baseline": "679e09e80878dff7b1c79b8537317b2b9e355331"
+    }
+  ]
+}

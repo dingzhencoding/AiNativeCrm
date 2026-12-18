@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "roles": [
+    "agent",
+    "fullstack"
+  ],
+  "core_layers": [
+    "data",
+    "harness",
+    "evo"
+  ],
+  "fullstack_increments": [
+    "product",
+    "delivery"
+  ],
+  "whole_project_requires_delivery": true,
+  "layer_is_not_bullet_quota": true,
+  "cycle_interpretation": "CI/CD，暂定，待用户澄清",
+  "data_cli_verified": false,
+  "automatic_evolution_verified": false
+}
